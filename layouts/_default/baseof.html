@@ -14,7 +14,7 @@
   >
     {{ partial "header.html" . }}
     <main class="mx-auto mb-10 mt-12 max-w-prose p-2">
-      {{ block "main" . }}{{ .Content | emojify }}{{ end }}
+      {{ block "main" . }}{{ .Content }}{{ end }}
     </main>
     <footer class="mx-auto mb-4 max-w-screen-md space-x-2 px-2 text-center">
       <a

@@ -26,9 +26,9 @@ menus:
     - name: "Codex"
       pageRef: /codex
       weight: 30
-    #   - name: 'Resume'
-    #     url: '/resume'
-    #     weight: 40
+    - name: 'Books'
+      url: '/books'
+      weight: 40
     - name: "Github"
       params:
         rel: external

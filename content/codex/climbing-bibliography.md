@@ -1,17 +1,14 @@
 ---
-title: "Bibliography"
+title: "Books"
 date: 2024-10-23
 lastmod: 2025-01-07
-description: A collection of my climbing books, including physical copies, local PDFs, online resources, and other formats, to document and explore various aspects of climbing.
+description: A collection of my books, including physical copies, local PDFs, online resources, and other formats.
 tags:
   - books
-  - climbing
-category: Ascent
+category: Shelf
 toc: true
 draft: false
 ---
-# Bibliography
-Collection of selected references on climbing and mountaineering, presented in the [Chicago style](/codex/chicago-style). Titles marked with ✓ indicate books I have read, while ✓✓ indicates books I own.
 
 **Légende**\
 **Statut :** ✓ lu · ~ en cours · … à lire\
@@ -22,10 +19,10 @@ Collection of selected references on climbing and mountaineering, presented in t
 ## Technical Guides
 
 Ballu, Yves\
-○ … [**Les alpinistes**](https://www.glenat.com/hommes-et-montagnes/les-alpinistes-9782723495011) _(fr)_; 2013
+○ … **Les alpinistes** (fr; 2013) [[link](https://www.glenat.com/hommes-et-montagnes/les-alpinistes-9782723495011)]
 
 Chappaz, Gilles\
-○ … [**En solo: Alpinistes et grimpeurs racontent**](https://www.glenat.com/hommes-et-montagnes/en-solo-9782344013847) (_fr_); 2016
+○ … **En solo: Alpinistes et grimpeurs racontent** (fr; 2016) [link](https://www.glenat.com/hommes-et-montagnes/en-solo-9782344013847)
 
 Conche, Sylvain\
 ◉ ✓ **Escalade - Guide des techniques sportives et traditionnelles** (_fr_); 2013
@@ -76,7 +73,7 @@ Vionnet, Frederic\
 ## Graphic Novels & Narratives
 
 Debon, Nicolas\
-◉ ✓ **L'invention du vide** (_fr_); 2012 ✓✓
+◉ ✓ **L'invention du vide** (_fr_); 2012
 
 Asselin, Jean-Michel\
 ◉ ~ [**Un Mensonge à l'Everest**](https://www.glenat.com/hommes-et-montagnes/un-mensonge-leverest-9782344050408) (_fr_); 2022 ✓✓
@@ -91,16 +88,16 @@ ISHIZUKA, Shinichi\
 ○ … [**Vertical**](https://www.glenat.com/seinen/vertical-tome-01-9782723491952) _(fr)_; 2005
 
 Modica, Gilles\
-[**Destin d'alpinistes**](https://www.glenat.com/hommes-et-montagnes/destin-dalpinistes-9782344029176) _(fr)_; 2019
+— … **Destin d'alpinistes** (fr; 2019) [link](https://www.glenat.com/hommes-et-montagnes/destin-dalpinistes-9782344029176)
 
 Taniguchi, Jirô; Yumemakura, Baku\
-◉ ~ **Le Sommet des Dieux** _(fr)_; 1994
+◉ ~ **Le Sommet des Dieux** (fr; 1994)
 
 TOSAKI, Shiro\
-○ ✓ **K, L’ivresse Des Sommets**; _(fr)_; 1998 ✓
+○ ✓ **K, L’ivresse Des Sommets** (fr; 1998)
 
 Troillet, Jean\
-○ … **Un homme: des 8000** _(fr)_; 2005
+○ … **Un homme: des 8000** (fr; 2005)
 
 
 ## Online Articles and PDFs

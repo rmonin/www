@@ -251,3 +251,4 @@ zeal,
 - https://switching.software
 - https://softwarearchitecture.tools/#modelling-tools
 - https://geminiprotocol.net/clients.html
+- https://github.com/trimstray/the-book-of-secret-knowledge?tab=readme-ov-file
