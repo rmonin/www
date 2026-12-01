@@ -173,6 +173,7 @@ I’m taking inventory of my gear to have a quick overview of what I own, noting
 - [Petzl Swift® RL](https://www.petzl.com/FR/fr/Sport/Lampes-frontales/SWIFT-RL) or [NitCore HC65 UHE](https://flashlight.nitecore.com/product/hc65_uhe)
 - Blue ice alpine runner 110cm x1
 - Petzl Rocha silver x1
+- [knife](https://www.auvieuxcampeur.fr/activites/grimpe-escalade-slackline/materiel-escalade/piranha-couteau.html)
 
 ## References
 - [Edelrid Catalog - 2012](http://thestonegroupwest.com/uploads/2/8/9/7/2897956/edelrid_catalog_2012.pdf)
