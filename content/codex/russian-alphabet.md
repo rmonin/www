@@ -6,6 +6,8 @@ lastmod: 2024-09-17
 lang: ru
 description: A reference page listing the Cyrillic alphabet, providing the letters and their corresponding sounds for quick learning and reference.
 tags:
+  - russian
+  - languages
 category: Language Learning
 toc: false
 draft: false

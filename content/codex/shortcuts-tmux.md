@@ -6,7 +6,6 @@ date: 2024-10-29
 lastmod: 2024-10-30
 tags:
   - cli
-  - tips
 category: Digital Toolkit
 toc: false
 draft: false

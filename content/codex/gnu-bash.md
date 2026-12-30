@@ -7,7 +7,6 @@ description: All my stuffs around the GNU Bash.
 tags:
   - shell
   - cli
-  - scripting
 category: Digital Toolkit
 toc: true
 draft: false

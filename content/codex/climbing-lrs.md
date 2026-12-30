@@ -5,6 +5,8 @@ date: 2024-10-15
 lastmod: 2024-10-16
 description: "Notes on lead rope solo: anchors, belay devices and backups."
 tags:
+  - climbing
+  - ropework
 category: Ascent
 toc: true
 draft: false

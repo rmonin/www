@@ -5,9 +5,7 @@ date: 2024-02-29
 lastmod: 2024-11-06
 description: Kind of inventory of OS, Apps, Cloud Services, Mics that I use or know
 tags:
-  - applications
-  - cloud
-  - inventory
+  - digital
 category: Digital Toolkit
 toc: true
 draft: false

@@ -7,8 +7,7 @@ lang: zh
 description: Improve your Chinese pronunciation.
 tags:
   - chinese
-  - hsk-3.0
-  - pronunciation
+  - languages
 category: Language Learning
 toc: true
 draft: false

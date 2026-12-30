@@ -5,6 +5,9 @@ stage: budding
 date: 2025-03-05
 lastmod: 2025-03-06
 lang: "fr"
+tags:
+  - home
+  - food
 category: Home & Maintenance
 toc: true
 draft: false

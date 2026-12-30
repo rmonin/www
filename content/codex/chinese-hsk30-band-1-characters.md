@@ -7,8 +7,7 @@ lang: zh
 description: Master Chinese characters from HSK 3.0 Band 1 with ease.
 tags:
   - chinese
-  - hsk-3.0
-  - characters
+  - hsk
 category: Language Learning
 toc: false
 draft: false

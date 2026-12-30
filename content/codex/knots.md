@@ -6,9 +6,8 @@ lastmod: 2024-10-17
 lang: "fr"
 description: A detailed guide on climbing knots, outlining their types, uses, and techniques to ensure safety and efficiency in climbing.
 tags:
-  - Knots
-  - Climbing
-  - Safety
+  - knots
+  - climbing
 category: Ascent
 toc: false
 draft: false

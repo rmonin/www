@@ -7,8 +7,7 @@ lang: zh
 description: Expand your Chinese vocabulary with HSK 3.0 Band 1 words.
 tags:
   - chinese
-  - hsk-3.0
-  - vocabulary
+  - hsk
 category: Language Learning
 toc: false
 draft: false

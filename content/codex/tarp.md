@@ -5,6 +5,9 @@ stage: seedling
 date: 2024-10-30
 lastmod: 2024-10-31
 lang: "fr"
+tags:
+  - camping
+  - gear
 category: Outdoor
 toc: false
 draft: false

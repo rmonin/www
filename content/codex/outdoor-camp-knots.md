@@ -5,6 +5,9 @@ stage: budding
 date: 2025-09-09
 lastmod: 2025-09-10
 lang: "fr"
+tags:
+  - knots
+  - camping
 category: Outdoor
 toc: true
 draft: false

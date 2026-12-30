@@ -5,8 +5,7 @@ date: 2024-02-25
 lastmod: 2024-02-28
 description: Explore different types of keyboards and their features.
 tags:
-  - device
-  - typing
+  - keyboards
 category: Hardware & Devices
 toc: false
 draft: false

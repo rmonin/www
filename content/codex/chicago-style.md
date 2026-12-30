@@ -5,9 +5,7 @@ date: 2024-10-24
 lastmod: 2024-10-24
 description: "How to cite a source and write a bibliography in the Chicago style."
 tags:
-  - note-taking
-  - productivity
-  - learning
+  - writing
 category: Other
 toc: false
 draft: false

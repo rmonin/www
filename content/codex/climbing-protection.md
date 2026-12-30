@@ -6,6 +6,8 @@ lastmod: 2024-10-28
 lang: "fr"
 description: "Types of temporary climbing protection, with some unusual models."
 tags:
+  - climbing
+  - gear
 category: Ascent
 toc: true
 draft: false

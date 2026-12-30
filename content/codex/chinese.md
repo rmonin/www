@@ -6,6 +6,7 @@ lastmod: 2024-03-07
 description: Explore the rich language of China.
 tags:
   - chinese
+  - languages
 category: Language Learning
 toc: true
 draft: false

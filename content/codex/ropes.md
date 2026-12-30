@@ -5,7 +5,9 @@ date: 2024-09-13
 lastmod: 2024-10-24
 lang: "fr"
 description: A quick reference on climbing ropes, summarizing different types, their characteristics, and key points to remember for proper selection and use.
-tags: climbing
+tags:
+  - climbing
+  - gear
 category: Ascent
 toc: false
 draft: false

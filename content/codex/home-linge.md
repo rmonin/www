@@ -5,6 +5,8 @@ stage: seedling
 date: 2024-10-31
 lastmod: 2024-11-01
 lang: "fr"
+tags:
+  - home
 category: Home & Maintenance
 
 draft: false

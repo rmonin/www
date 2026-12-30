@@ -7,8 +7,7 @@ lang: zh
 description: Discover and understand Chinese radicals for language proficiency.
 tags:
   - chinese
-  - hsk-3.0
-  - radicals
+  - hsk
 category: Language Learning
 toc: false
 draft: false

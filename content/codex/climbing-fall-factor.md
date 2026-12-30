@@ -6,9 +6,8 @@ lastmod: 2024-09-17
 lang: fr
 description: An informative sheet on fall factor in climbing, explaining its significance, calculations, and how it impacts safety during climbs.
 tags:
-  - FallFactor
-  - Climbing
-  - Safety
+  - climbing
+  - safety
 category: Ascent
 toc: false
 draft: false

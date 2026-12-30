@@ -7,7 +7,6 @@ description: Bourne Shell scripting, commands, and best practices.
 tags:
   - shell
   - cli
-  - scripting
 category: Digital Toolkit
 toc: true
 draft: false

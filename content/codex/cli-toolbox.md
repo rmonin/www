@@ -7,7 +7,6 @@ lastmod: 2024-03-05
 description: "General-purpose aliases and helpers for daily terminal usage."
 tags:
   - cli
-  - tips
 category: Digital Toolkit
 toc: true
 draft: false
