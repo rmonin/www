@@ -1,0 +1,142 @@
+:root{color-scheme:light dark;--heading:light-dark(#111827,#fff);--text:light-dark(#374151,#d1d5db);--muted:light-dark(#6b6b6b,#a3a3a3);--accent:light-dark(#db2777,#ec4899);--surface:light-dark(#ffedd5,#374151);--line:light-dark(#d6d3d1,#4b5563)}
+html{background:light-dark(#fff7ed,#1f2937)}
+body{color:var(--text);overflow-wrap:anywhere;max-width:42rem;margin:2rem auto;padding:0 1rem;font:1rem/1.5 system-ui,sans-serif}
+h1{line-height:1.1;margin:3rem 0 1rem}
+h2{margin-top:3rem}
+h5,h6{font-size:1rem;margin:1.33em 0}
+h1,h2,h3,h4,h5,h6,th,dt,strong,header>a{color:var(--heading)}
+dt{font-weight:700}
+blockquote{margin-inline:0;padding-left:1rem;border-left:.2em solid var(--accent)}
+li:has(>input){list-style:none}
+small{font-variant-numeric:tabular-nums}
+/* The line under the title: the language is on the right. */
+p:has(small+small){display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:.25rem 1rem}
+small+small{white-space:nowrap}
+small,del,header nav a,footer a{color:var(--muted)}
+header,header nav,footer{display:flex;flex-wrap:wrap;gap:.25rem 1rem}
+header a,footer a{text-decoration:none}
+/* The title of the site: the "~" is gray as the menu, and magenta under the mouse. */
+header>a{
+margin-right:auto;font-weight:700;
+&::before{content:"~ " / "";color:var(--muted);font-weight:400}
+&:hover{color:var(--heading)}
+&:hover::before{color:var(--accent)}
+}
+footer{margin-top:4rem}
+a{color:var(--heading);text-decoration:underline .1em var(--accent);text-underline-offset:.25em}
+/* A link in a gray text is gray too. Its line stays magenta. */
+:is(small,del,figcaption,caption) a{color:inherit}
+a:hover,[aria-current]{color:var(--accent)}
+/* A small arrow after each external link, as high as the number of a footnote. It is the background of the link: it always stays with the last word. */
+@media screen{
+a[href^="http"]{
+padding-right:.6em;
+background:right .05em/.5em no-repeat url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 8 8"><style>path{fill:none;stroke:%23db2777}@media(prefers-color-scheme:dark){path{stroke:%23ec4899}}</style><path d="M1 7 7 1M2 1h5v5"/></svg>')
+}
+}
+/* The lists of links of the index pages, not the contents of a note. */
+:not(header)>nav:not([id]){line-height:1.8;margin-left:-1.25rem}
+:not(header)>nav:not([id]) a{display:inline-block;margin-left:1.25rem}
+/* Contents of a note: light like the menu, in two columns when there is room. */
+details{margin:1rem 0 2rem;padding:.4rem 0;border-block:1px solid var(--line);font-size:.9em}
+summary{color:var(--muted);cursor:pointer}
+summary::marker{color:var(--accent)}
+details nav{columns:14rem;column-gap:2.5rem;column-rule:1px solid var(--line);margin:.6rem 0 .4rem}
+details ul{list-style:none;margin:0;padding:0}
+details ul ul{padding-left:1rem}
+details li{break-inside:avoid;padding-bottom:.2rem}
+details li li{padding:0}
+details a{text-decoration:none}
+details li li a{color:var(--muted)}
+/* One page for each line: the Log, then "See also" and the page of a tag (section on the right). */
+.log,.rows{list-style:none;padding:0}
+.log li,.rows li{margin:.6rem 0}
+.rows li{display:flex;justify-content:space-between;align-items:baseline;gap:1rem}
+.rows small{white-space:nowrap}
+/* The titles under the separator, at the end of a page. */
+body>hr~h2{font-size:1rem;margin:0 0 1rem}
+/* Previous and next entry of the Log. */
+.pager{display:flex;flex-wrap:wrap;gap:.4rem 1.25rem;margin-bottom:2rem}
+[rel=next]{margin-left:auto;text-align:right}
+th,pre{background:var(--surface)}
+table{width:100%;margin:1rem 0;overflow-wrap:break-word;border-collapse:collapse;font-variant-numeric:tabular-nums}
+th,td{padding:.3rem .6rem;text-align:left;border-bottom:1px solid var(--line)}
+@media screen{thead{position:sticky;top:0;z-index:1}}
+code,kbd{font:.9em ui-monospace,monospace}
+:not(pre)>code,kbd{padding:.1em .35em;border-radius:.25em;color:var(--heading);background:var(--surface)}
+kbd{border:1px solid var(--line);border-bottom-width:3px;white-space:nowrap}
+/* The symbols of the Bookshelf, at the start of a line. */
+br+code{padding:0 .3em 0 0;background:none}
+/* A larger area to touch around the short links, not visible: languages, footnotes. */
+br:first-child~strong~a,[hreflang],.footnote-ref,.footnote-backref{position:relative;border:solid #0000;border-width:.25em .5em;margin:0 -.5em}
+sup{line-height:0}
+abbr{text-decoration:underline dotted;text-underline-offset:.25em;cursor:help}
+.footnote-ref,.footnote-backref,.footnotes ::marker{color:var(--accent);text-decoration:none}
+/* A short line, then the notes. After a click, the note or its number lights up. */
+.footnotes{
+font-size:.9em;
+hr{width:4rem;margin-bottom:1rem}
+ol{margin:0;padding-left:1.4em}
+li{padding:.2rem 0}
+p{margin:0}
+}
+.footnote-backref{font-size:.85em}
+@media screen{
+li:target{background:var(--surface);box-shadow:-1.4em 0 var(--surface)}
+sup:target{background:var(--accent);border-radius:.2em;a{color:light-dark(#fff,#000)}}
+}
+/* After a jump, some space stays above the target. */
+[id]{scroll-margin-top:3rem}
+/* Colors of the code blocks. Hugo writes these classes (Chroma), one line for each kind:
+   comment, keyword, string, command or function, variable or number. */
+.c,.c1,.cm,.ch,.cp{color:light-dark(#57534e,#b8bcc4);font-style:italic}
+.k,.kd,.kn,.kr,.kc,.ow{color:light-dark(#be185d,#f9a8d4)}
+.s,.s1,.s2,.sb,.sd,.se,.si{color:light-dark(#166534,#86efac)}
+.nb,.nf,.nc,.nt,.fm{color:light-dark(#1e40af,#93c5fd)}
+.nv,.m,.mi,.mf,.vm,.na{color:light-dark(#9a3412,#fdba74)}
+pre{padding:.6rem;border:1px solid var(--line);overflow:auto}
+img,video{max-width:100%}
+img{background:#fff;color:#374151}
+/* The SVG files are transparent and change their own colors in dark mode. */
+img[src$=".svg"]{background:none;color:inherit}
+figure{margin:1rem 0;text-align:center}
+figure img,video{vertical-align:bottom}
+.wide img,.wide video{width:100%}
+figcaption,caption{padding:.4rem;color:var(--muted);font-size:.85em;text-align:center}
+caption{caption-side:bottom}
+/* Wide images, videos and tables: wider than the text when the screen has room. */
+.wide{--wide:min(64rem,100vw - 2rem);width:var(--wide);margin-inline:calc((100% - var(--wide))/2)}
+/* A thin gray line closes a page. The short magenta line is only for the text of a note. */
+hr{margin:3rem 0 1.5rem;border:0;border-top:1px solid var(--line)}
+main>hr{width:4rem;margin:2rem auto;border-top:.2em solid var(--accent)}
+/* On a phone, a table goes to the edges of the screen: a cut line shows that there is more to see. */
+@media screen and (max-width:40rem){
+table,table.wide{display:block;overflow:auto;overflow-wrap:normal;width:auto;margin-inline:-1rem;padding-inline:1rem}
+td:last-child{min-width:10rem}
+caption{text-align:left}
+}
+/* On paper: only the note, in the light colors, with nothing cut at the edge. */
+@media print{
+@page{margin:2cm}
+:root{color-scheme:light}
+html{background:none;font-size:11pt}
+body{max-width:none;margin:0;padding:0 1px}
+header nav a:not([aria-current=true]),footer,details,video,figure:has(video),.footnote-backref,small:has([hreflang]),.pager,body>hr,body>hr~*{display:none}
+/* The menu becomes a light path, close to the title: "~ RMM / Codex". */
+header{gap:.4em;font-size:.9em}
+header>a{margin:0}
+header [aria-current]{color:var(--muted);&::before{content:"/ "}}
+h1{margin-top:.5rem}
+p,tr,thead,pre,figure,blockquote{break-inside:avoid}
+/* A title stays with the text or the image that follows. Safari needs help: some empty space under the title must fit on the page too. */
+h2,h3,h4,h5,h6{
+--space:6rem;break-after:avoid;break-inside:avoid;
+&:has(+figure){--space:7cm}
+&::after{content:"";display:block;height:var(--space);margin-bottom:calc(-1*var(--space))}
+}
+pre{white-space:pre-wrap}
+.wide{--wide:100%}
+img{max-height:20cm;object-fit:contain}
+/* Safari keeps the white lines of dark mode in an SVG. */
+img[src$=".svg"]{filter:brightness(0)}
+}

@@ -1,8 +1,0 @@
-{{ define "main" }}
-  {{ partial "title.html" .Title }}
-  <ul>
-    {{ range .Pages }}
-      {{ partial "page-list-item.html" . }}
-    {{ end }}
-  </ul>
-{{ end }}

@@ -1,47 +1,79 @@
 ---
-baseURL: "https://monin.vip/"
-defaultContentLanguage: en
-title: "RMM"
-# subtitle: The Best Widgets on Earth
-summaryLength: 55
+baseURL: "https://www.monin.vip/"
+title: "Romain Monin"
+enableEmoji: true
+# The date of the last commit of each note, for `layouts/page.html`.
+enableGitInfo: true
+frontmatter:
+  lastmod: [lastmod, date]
+# One site, with notes in several languages: "mul" means "multiple languages".
+# With "en" here, Hugo would read `compass.en.md` as `compass.md`.
+defaultContentLanguage: mul
+languages:
+  mul: {locale: en}
 
 params:
-  # description recommended length is typically around 150 to 160 characters. End with a sentence that calls to action (CTA).
-  description: "Welcome to RMM's space, where I share insights, projects, and thoughts. Join me as I explore various topics and share my experiences."
-  # Keywords: optional, 5 items max.
-  keywords: ["Technology", "Innovation", "Inspiration", "Learning", "Growth"]
-  author: "Romain Monin"
-  contact:
-    phone: "+ 33 (0)6 20 63 42 56"
-    email: "www@romain-monin.fr"
+  description: "Romain Monin's reference notes: climbing, command line, languages and more."
+  email: "www@romain-monin.fr"
+  github: "https://github.com/rmonin"
+  # The redesign changed all the notes on this day. A commit counts as an edit only after it.
+  redesign: "2026-12-30"
+  # The languages of the notes. No `lang` in the front matter means English.
+  # The order is the order of choice: the lists show a note in the first language that it has.
+  languages: [en, fr, es, ru, zh]
 
+# A translation is a file next to the note, with the language in its name: `compass.md`, `compass.fr.md`.
+# Hugo does not put it in the lists: layouts/_partials/versions.html finds it.
+cascade:
+  - {target: {path: "/**.en"}, params: {lang: en}, build: {list: never}}
+  - {target: {path: "/**.fr"}, params: {lang: fr}, build: {list: never}}
+  - {target: {path: "/**.es"}, params: {lang: es}, build: {list: never}}
+  - {target: {path: "/**.ru"}, params: {lang: ru}, build: {list: never}}
+  - {target: {path: "/**.zh"}, params: {lang: zh}, build: {list: never}}
+
+# A page that is a draft is not in the menu.
 menus:
   main:
-    - name: "Log"
-      pageRef: /log
+    - pageRef: /log
       weight: 10
-    # - name: "Articles"
-    #   pageRef: /articles
-    #   weight: 20
-    - name: "Codex"
-      pageRef: /codex
+    - pageRef: /codex
+      weight: 15
+    - pageRef: /bookshelf
       weight: 30
-    #   - name: 'Resume'
-    #     url: '/resume'
-    #     weight: 40
-    - name: "Github"
-      params:
-        rel: external
-      pre: <i class="fa-brands fa-github"></i><span class="hidden">GitHub</span>
-      url: https://github.com/rmonin
-      weight: 99
+  footer:
+    - pageRef: /about
+      weight: 10
+    - pageRef: /now
+      weight: 20
 
 taxonomies:
   tag: tags
 
-languages:
-  en:
-    languageCode: en-US
-    languageDirection: ltr
-    languageName: English
-    weight: 1
+# "See also" under a note: the same tags first, then the same theme.
+related:
+  threshold: 20
+  includeNewer: true
+  toLower: true
+  indices:
+    - name: tags
+      weight: 100
+    - name: category
+      weight: 30
+
+# Syntax colors at build time, no JavaScript. The colors are in assets/style.css.
+# Links to `.md` files become links to the pages, so they work in Obsidian too.
+markup:
+  highlight:
+    noClasses: false
+  goldmark:
+    # {.wide} under a table, and images outside of paragraphs (see layouts/_markup).
+    parser:
+      attribute:
+        block: true
+      wrapStandAloneImageWithinParagraph: false
+    # Allows HTML in the notes, for example <abbr title="...">.
+    renderer:
+      unsafe: true
+    renderHooks:
+      link:
+        useEmbedded: always

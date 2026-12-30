@@ -1,5 +1,6 @@
 ---
 title: Tips
+stage: budding
 date: 2024-03-05
 lastmod: 2024-03-05
 description: Enhance your command line skills with these useful tips.

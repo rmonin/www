@@ -28,7 +28,7 @@ Then checked some [thread](https://lists.gnu.org/archive/html/stow-devel/2011-11
 
 ## Retrieve code to play with
 
-I [previously](/log/240308a-bug-in-gnu-stow/#check-source-code) cloned original repo from [Savannah GNU's forge](https://savannah.gnu.org/projects/stow). So, in addition I forked github repo and aggregated everything on same local git project and checked [INSTALL.md](https://raw.githubusercontent.com/aspiers/stow/master/INSTALL.md)
+I [previously](/log/240308a-bug-on-gnu-stow/#check-source-code) cloned original repo from [Savannah GNU's forge](https://savannah.gnu.org/projects/stow). So, in addition I forked github repo and aggregated everything on same local git project and checked [INSTALL.md](https://raw.githubusercontent.com/aspiers/stow/master/INSTALL.md)
 
 ```
 $ cd ~/Devel/GNU/stow

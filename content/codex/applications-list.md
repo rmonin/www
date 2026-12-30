@@ -1,5 +1,6 @@
 ---
 title: Applications List
+stage: evergreen
 date: 2024-02-29
 lastmod: 2024-11-06
 description: Kind of inventory of OS, Apps, Cloud Services, Mics that I use or know
@@ -251,3 +252,4 @@ zeal,
 - https://switching.software
 - https://softwarearchitecture.tools/#modelling-tools
 - https://geminiprotocol.net/clients.html
+- https://github.com/trimstray/the-book-of-secret-knowledge?tab=readme-ov-file

@@ -1,0 +1,12 @@
+{{- /* ![alt](file.jpg "Caption"), also for a video (.mp4, .webm).
+     Add #wide to the address for a wide image or video. */ -}}
+{{- $src := strings.TrimSuffix "#wide" .Destination -}}
+{{- $media := printf `<img src="%s" alt="%s">` ($src | htmlEscape) (.PlainText | htmlEscape) | safeHTML -}}
+{{- if in (slice ".mp4" ".webm") (path.Ext $src | lower) -}}
+  {{- $media = printf `<video src="%s" aria-label="%s" controls preload="metadata"></video>` ($src | htmlEscape) (.PlainText | htmlEscape) | safeHTML -}}
+{{- end -}}
+{{- if .IsBlock -}}
+<figure{{ if ne $src .Destination }} class="wide"{{ end }}>{{ $media }}{{ with .Title }}<figcaption>{{ . | markdownify }}</figcaption>{{ end }}</figure>
+{{- else -}}
+{{ $media }}
+{{- end -}}

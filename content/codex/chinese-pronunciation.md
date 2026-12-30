@@ -1,14 +1,14 @@
 ---
 title: Pronunciation
+stage: budding
 date: 2024-03-06
 lastmod: 2024-03-07
-lang: cn
+lang: zh
 description: Improve your Chinese pronunciation.
 tags:
   - chinese
   - hsk-3.0
   - pronunciation
-category:
 category: Language Learning
 toc: true
 draft: false

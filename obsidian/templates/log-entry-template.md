@@ -1,7 +1,6 @@
 ---
 title: {{title}}
 date: {{date}}
-lastmod: {{date}}
 description: null
 tags: null
 toc: false

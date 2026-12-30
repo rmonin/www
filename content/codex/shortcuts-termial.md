@@ -1,5 +1,7 @@
 ---
 title: Terminal Shortcuts
+description: "Keyboard shortcuts for the terminal, on Linux and macOS."
+stage: evergreen
 date: 2024-10-29
 lastmod: 2024-10-30
 tags:

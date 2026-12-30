@@ -11,9 +11,6 @@ hugo_stats.json
 ### NodeJS ###
 node_modules/
 
-### Tailwind CSS ###
-assets/css/style.css
-
 ### macOS ###
 .DS_Store
 

@@ -1,5 +1,5 @@
 module.exports = {
-  plugins: ["prettier-plugin-go-template", "prettier-plugin-tailwindcss"],
+  plugins: ["prettier-plugin-go-template"],
   overrides: [
     {
       files: ["*.html"],

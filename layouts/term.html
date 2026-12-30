@@ -1,0 +1,11 @@
+{{/* One tag: its pages, then all the tags to go to another one. */}}
+{{ define "main" }}
+<p><small>tag, {{ len .Pages }} {{ cond (eq (len .Pages) 1) "page" "pages" }}</small></p>
+{{ partial "rows.html" (partial "first.html" .Pages).ByTitle }}
+{{ end }}
+
+{{ define "end" }}
+<hr>
+<h2>All tags</h2>
+{{ partial "tags.html" . }}
+{{ end }}

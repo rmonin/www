@@ -1,5 +1,7 @@
 ---
 title: Camp Knots
+description: "The essential knots for camping, with the basic vocabulary."
+stage: budding
 date: 2025-09-09
 lastmod: 2025-09-10
 lang: "fr"

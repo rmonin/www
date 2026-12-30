@@ -1,5 +1,6 @@
 ---
 title: Cordes
+stage: budding
 date: 2024-09-13
 lastmod: 2024-10-24
 lang: "fr"

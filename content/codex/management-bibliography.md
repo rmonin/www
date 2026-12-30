@@ -8,7 +8,7 @@ tags:
   - management
 category: Management
 toc: true
-draft: false
+draft: true
 ---
 # Bibliography
 Collection of selected references on management, presented in the [Chicago style](/codex/chicago-style). Titles marked with ✓ indicate books I have read, while ✓✓ indicates books I own.

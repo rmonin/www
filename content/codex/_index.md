@@ -1,6 +1,6 @@
 ---
-title: "Codex"
-keywords: [Features, Wiki]
-description: Explore my collection of public notes and centralized knowledge repository. Dive into my codex for valuable insights and references.
-weight: 30
+title: Codex
+description: My reference notes, by theme.
 ---
+
+Each note shows its stage: _seedling_ is a first draft, _budding_ is useful but incomplete, _evergreen_ is mature and rarely changes.

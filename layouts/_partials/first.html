@@ -1,0 +1,4 @@
+{{/* The same notes, each one in its first language, to sort them by the title that the reader sees. */}}
+{{ $pages := first 0 . }}
+{{ range . }}{{ $pages = $pages | append (partial "versions.html" .).first }}{{ end }}
+{{ return $pages }}

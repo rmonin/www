@@ -1,5 +1,6 @@
 ---
 title: Алфавит
+stage: evergreen
 date: 2024-09-16
 lastmod: 2024-09-17
 lang: ru

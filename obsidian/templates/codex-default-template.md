@@ -1,11 +1,9 @@
 ---
 title: {{title}}
+description: ""
 date: {{date}}
-lastmod: {{date}}
-description: null
-tags: null
-category: null
-tags: null
-toc: false
+stage: seedling
+category: Other
 draft: true
 ---
+

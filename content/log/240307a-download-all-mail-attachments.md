@@ -2,7 +2,7 @@
 title: Download all mail attachments
 date: 2024-03-07
 lastmod: 2024-03-07
-description:
+description: "How to download all the attachments of a mailbox with mutt."
 tags:
   - mutt
   - efficiency

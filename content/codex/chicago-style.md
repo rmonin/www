@@ -1,8 +1,9 @@
 ---
 title: Chicago Style
+stage: budding
 date: 2024-10-24
 lastmod: 2024-10-24
-description: 
+description: "How to cite a source and write a bibliography in the Chicago style."
 tags:
   - note-taking
   - productivity

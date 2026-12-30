@@ -1,0 +1,5 @@
+{{/* The day of the last change: the last commit since the redesign, or the line `lastmod` of an older note.
+     The first commit of a Log entry (no parent) is its publication, not a change. */}}
+{{ $edited := .Lastmod.Format "2006-01-02" }}
+{{ with .GitInfo }}{{ $commit := .AuthorDate.Format "2006-01-02" }}{{ if and (gt $commit site.Params.redesign) (or .Parent (ne $.Section "log")) }}{{ $edited = $commit }}{{ end }}{{ end }}
+{{ return $edited }}

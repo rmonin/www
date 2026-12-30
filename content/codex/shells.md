@@ -1,5 +1,6 @@
 ---
 title: Shells
+stage: seedling
 date: 2024-03-12
 lastmod: 2024-03-14
 description: Dive into the world of command shells and their functionalities.

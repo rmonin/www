@@ -1,0 +1,41 @@
+{{ $title := cond (eq .Kind "term") (lower .Title) .Title -}}
+{{ $versions := dict "note" . "all" (slice) }}{{ if .IsPage }}{{ $versions = partial "versions.html" . }}{{ end -}}
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ $title }} | {{ site.Title }}{{ end }}</title>
+<meta property="og:title" content="{{ $title }}">
+<meta name="description" property="og:description" content="{{ .Description | default site.Params.description }}">
+{{- if not hugo.IsProduction }}
+<meta name="robots" content="noindex, nofollow">
+{{- end }}
+<link rel="icon" href="{{ "favicon.svg" | relURL }}">
+<link rel="canonical" href="{{ .Permalink }}">
+{{- if gt (len $versions.all) 1 }}{{ range $versions.all }}
+<link rel="alternate" hreflang="{{ .code }}" href="{{ .page.Permalink }}">
+{{- end }}{{ end }}
+<link rel="alternate" type="application/rss+xml" title="RSS" href="{{ "index.xml" | relURL }}">
+{{ with resources.Get "style.css" | minify | fingerprint }}<link rel="stylesheet" href="{{ .RelPermalink }}">{{ end }}
+<header>
+<a href="{{ "/" | relURL }}">RMM</a>
+<nav>
+{{- range site.Menus.main }}{{ with .Page }}
+<a href="{{ .RelPermalink }}"{{ if eq $ . }} aria-current="page"{{ else if or ($.IsDescendant .) (eq $versions.note .) }} aria-current="true"{{ end }}>{{ .LinkTitle }}</a>
+{{- end }}{{ end }}
+</nav>
+</header>
+<main{{ with .Params.lang }} lang="{{ . }}"{{ end }}>
+<h1>{{ $title }}</h1>
+{{ block "main" . }}{{ end }}
+</main>
+{{/* What comes after the text: see page.html and term.html. */}}
+{{ block "end" . }}{{ end }}
+<footer>
+{{- range site.Menus.footer }}{{ with .Page }}
+<a href="{{ .RelPermalink }}"{{ if eq $ . }} aria-current="page"{{ else if or ($.IsDescendant .) (eq $versions.note .) }} aria-current="true"{{ end }}>{{ .LinkTitle }}</a>
+{{- end }}{{ end }}
+<a href="{{ "index.xml" | relURL }}">RSS</a>
+<a href="{{ site.Params.github }}">GitHub</a>
+<a href="mailto:{{ site.Params.email }}">Mail</a>
+</footer>

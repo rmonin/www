@@ -2,7 +2,7 @@
 title: I hate the streamlining UX of Settings Panel
 date: 2024-03-26
 lastmod: 2024-03-26
-description:
+description: "Why simplified settings panels are a problem for advanced needs."
 tags:
   - streamlining
   - settings

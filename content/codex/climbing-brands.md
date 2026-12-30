@@ -1,5 +1,6 @@
 ---
 title: "Brands"
+stage: budding
 date: 2025-01-03
 lastmod: 2025-01-04
 description: A collection of brands I know.

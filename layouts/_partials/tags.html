@@ -1,0 +1,8 @@
+{{/* All the tags, the most used first. The open tag is magenta. */}}
+{{ $page := . }}
+{{ $tags := where (site.GetPage "/tags").Pages.ByTitle "Pages.Len" "gt" 0 }}
+<nav>
+{{- range sort $tags "Pages.Len" "desc" }}
+<a href="{{ .RelPermalink }}"{{ if eq . $page }} aria-current="page"{{ end }}>{{ .LinkTitle | lower }} <small>({{ len .Pages }})</small></a>
+{{- end }}
+</nav>

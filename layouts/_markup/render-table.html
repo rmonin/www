@@ -1,0 +1,14 @@
+{{- /* A line {.wide caption="Text"} just under the table is optional. */ -}}
+<table{{ with .Attributes.class }} class="{{ . }}"{{ end }}>
+{{- with .Attributes.caption }}<caption>{{ . | markdownify }}</caption>{{ end }}
+{{- define "_partials/row.html" }}
+<tr>
+{{- $tag := .tag }}
+{{- range .cells }}
+{{ printf "<%s%s>" $tag (cond (eq .Alignment "") "" (printf ` style="text-align:%s"` .Alignment)) | safeHTML }}{{ .Text }}{{ printf "</%s>" $tag | safeHTML }}
+{{- end }}
+</tr>
+{{- end }}
+<thead>{{ range .THead }}{{ partial "row.html" (dict "tag" "th" "cells" .) }}{{ end }}</thead>
+<tbody>{{ range .TBody }}{{ partial "row.html" (dict "tag" "td" "cells" .) }}{{ end }}</tbody>
+</table>

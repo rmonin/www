@@ -1,5 +1,7 @@
 ---
 title: "Canalisation"
+description: "A homemade gel to unclog the pipes."
+stage: seedling
 date: 2025-01-07
 lastmod: 2025-01-08
 lang: "fr"
