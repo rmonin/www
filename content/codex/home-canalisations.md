@@ -1,5 +1,5 @@
 ---
-title: "Canalisation"
+title: "Canalisations"
 description: "A homemade gel to unclog the pipes."
 stage: seedling
 date: 2025-01-07
@@ -11,13 +11,14 @@ category: Home & Maintenance
 
 draft: false
 ---
-# DIY Entretiens Des canalisations
+# Entretien des canalisations
 
-## Gel Déboucheur
+## Gel déboucheur
 
-https://www.youtube.com/shorts/i4Q221esXDk
+[Vidéo](https://www.youtube.com/shorts/i4Q221esXDk) de Jonathan Coni.
 
-- 50cl eau chaude (pour faciliter le mélange)
-- 5 CàS de savon noir
-- 4 CàS cristaux de soude
+- 50 cl d'eau chaude (pour faciliter le mélange)
+- 5 <abbr title="cuillère à soupe">CàS</abbr> de savon noir
+- 4 CàS de cristaux de soude
 
+Verser dans la canalisation, laisser agir 30 minutes, puis rincer à l'eau très chaude.

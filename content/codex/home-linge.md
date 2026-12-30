@@ -11,21 +11,29 @@ category: Home & Maintenance
 
 draft: false
 ---
-# DIY Entretiens du Linge
+# Entretien du linge
 
 ## Linge blanc
 
-https://www.youtube.com/watch?v=IfEmWRGB1SE
+[Vidéo](https://www.youtube.com/watch?v=IfEmWRGB1SE) de Jonathan Coni.
 
-Dans un bac d'eau chaude (pour faciliter le mélange) ou directement dans le lave linge :
-- 3 Cuillère de percarbonate
-- 3 Cuillères de cristaux de soude
+Dans un bac d'eau chaude (pour faciliter le mélange) ou directement dans le lave-linge :
+
+- 3 <abbr title="cuillère à soupe">CàS</abbr> de percarbonate
+- 3 CàS de cristaux de soude
 
 ## Lessive
 
-https://www.youtube.com/watch?v=PUxRKadZFR8
+[Vidéo](https://www.youtube.com/watch?v=PUxRKadZFR8) de Jonathan Coni.
 
-Faire un pot avec:
-- 3 càs copaux de savon de marseille
-- 1 càs cristaux de soude
-- 1 càs percarbonate
+Proportions, à mélanger à sec dans un pot :
+
+- 3 CàS de copeaux de savon de Marseille
+- 1 CàS de cristaux de soude
+- 1 CàS de percarbonate
+
+**Dose** : 1 CàS par machine, directement dans le tambour.
+
+Préparer de petites quantités : les copeaux restent en surface et les poudres tombent au fond. Remuer avant chaque usage.
+
+Laver à 40 °C ou plus, sinon le percarbonate agit peu. Ne pas utiliser sur la laine ni la soie.
