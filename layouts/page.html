@@ -4,11 +4,8 @@
 {{/* A draft exists only on the local site: a line shows it, also on a page without a section. */}}
 {{ if and .Draft (not .Section) }}<p><small><strong>draft</strong></small></p>{{ end }}
 {{ if or .Section (gt (len $versions.all) 1) }}
-{{/* The day of the last change: the last commit since the redesign, or the line `lastmod` of an older note.
-     The first commit of a Log entry (no parent) is its publication, not a change. */}}
 {{ $day := .Date.Format "2006-01-02" }}
-{{ $edited := .Lastmod.Format "2006-01-02" }}
-{{ with .GitInfo }}{{ $commit := .AuthorDate.Format "2006-01-02" }}{{ if and (gt $commit site.Params.redesign) (or .Parent (ne $.Section "log")) }}{{ $edited = $commit }}{{ end }}{{ end }}
+{{ $edited := partial "edited.html" . }}
 {{/* This line and "Contents" are in English, also in a note in another language. */}}
 <p{{ with .Params.lang }} lang="en"{{ end }}>
 {{- if .Section }}<small>{{ if .Draft }}<strong>draft</strong>, {{ end }}

@@ -1,0 +1,7 @@
+{{ printf `<?xml version="1.0" encoding="utf-8" standalone="yes"?>` | safeHTML }}
+{{/* As the sitemap of Hugo, but with the same date as under the title of the page. */}}
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{{- range .Pages }}{{ if .Permalink }}
+<url><loc>{{ .Permalink }}</loc>{{ if and .IsPage (not .Lastmod.IsZero) }}<lastmod>{{ partial "edited.html" . }}</lastmod>{{ end }}</url>
+{{- end }}{{ end }}
+</urlset>
