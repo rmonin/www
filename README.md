@@ -32,7 +32,9 @@ Images, videos and tables have the width of the text. To caption or widen one:
 
 An SVG has no background: it must be transparent, and must hold its own colors for dark mode (`@media (prefers-color-scheme: dark)` in the file). The other images have a white background.
 
-A note needs a title and one sentence. Optional front matter:
+A note needs a title and one sentence. `title` is the short name, for the lists. For a longer title on the page, start the text with `# Longer title`.
+
+Optional front matter:
 
 | Key | Values | Use |
 | --- | --- | --- |

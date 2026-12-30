@@ -1,4 +1,6 @@
 {{ $title := cond (eq .Kind "term") (lower .Title) .Title -}}
+{{/* A page shows the first h1 of its text, the lists show `title`. With no h1, both show `title`. */}}
+{{ if .IsPage }}{{ with findRE `(?s)<h1.*?</h1>` .Content 1 }}{{ $title = index . 0 | plainify | htmlUnescape | strings.TrimSpace }}{{ end }}{{ end -}}
 {{ $versions := dict "note" . "all" (slice) }}{{ if .IsPage }}{{ $versions = partial "versions.html" . }}{{ end -}}
 <!doctype html>
 <html lang="en">

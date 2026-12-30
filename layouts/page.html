@@ -16,7 +16,7 @@
 {{ if $note.Params.toc }}
 <details><summary{{ with .Params.lang }} lang="en"{{ end }}>Contents</summary>{{ .TableOfContents }}</details>
 {{ end }}
-{{/* The title is already on the page: drop the first h1 of the note. */}}
+{{/* The first h1 of the note is already the title of the page (see baseof.html): drop it here. */}}
 {{ $content := replaceRE `(?s)<h1.*?</h1>` "" .Content 1 }}
 {{/* A quote can end with a line "— Author, Book": show it small and gray.
      Inline code that starts with a modifier key (`Ctrl+A`) becomes a key. */}}
