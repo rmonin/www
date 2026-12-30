@@ -1,21 +1,20 @@
 ---
-title: Bug on GNU Stow 3/3
+title: Bug in GNU Stow 3/3
 date: 2024-09-17
 lastmod: 2024-09-17
-description: "Identify and troubleshoot bugs in GNU Stow: Part 2"
+description: "Identify and troubleshoot bugs in GNU Stow: Part 3"
 tags:
   - stow
-  - bug
-  - fix
+  - free-software
 toc: false
 draft: false
 ---
 
-# Stow is fixed by the community !
+# Stow is fixed by the community!
 
-This is a continuation of the log entry [Bug on GNU Stow 2/2](240309a-bug-on-gnu-stow-2.md)
+This is a continuation of the log entry [Bug in GNU Stow 2/3](240309a-bug-on-gnu-stow-2.md).
 
-Found on stow official [NEWS](https://git.savannah.gnu.org/cgit/stow.git/tree/NEWS)
+Found in the official Stow [NEWS](https://git.savannah.gnu.org/cgit/stow.git/tree/NEWS):
 
 ```
 * Changes in version 2.4.1

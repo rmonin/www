@@ -1,22 +1,21 @@
 ---
-title: Bug on GNU Stow 1/3
+title: Bug in GNU Stow 1/3
 date: 2024-03-08
 lastmod: 2024-03-08
 description: Identify and troubleshoot bugs in GNU Stow.
 tags:
   - stow
-  - bug
-  - fix
+  - free-software
 draft: false
 ---
 
-# Bug on GNU Stow
+# Bug in GNU Stow
 
-Today I discovered a bug on stow. Here is a detail of my research around all this topic
+Today I discovered a bug in Stow. Here are the details of my research on this topic.
 
-## which bug ?
+## Which bug?
 
-to make it simple, `--dotfiles` seems not working correctly in addition to some parameters such as `--dir` and/or `--target` + dirs using `dot-` prefix in replacement of period
+To make it simple, `--dotfiles` does not seem to work correctly in combination with some parameters such as `--dir` and/or `--target`, and with directories that use the `dot-` prefix in place of a period.
 
 ## Steps
 
@@ -47,30 +46,30 @@ $ man stow | grep dotfiles -A 10
 
 ### See official online documentation
 
-I looked for official [Known-Bugs](https://www.gnu.org/software/stow/manual/html_node/Known-Bugs.html#Known-Bugs) section. There is officially no bug identified on documentation for 2.3.1. My current version is up to date :
+I looked for the official [Known-Bugs](https://www.gnu.org/software/stow/manual/html_node/Known-Bugs.html#Known-Bugs) section. There is officially no bug identified in the documentation for 2.3.1. My current version is up to date:
 
 ```
-$ stow --verions
+$ stow --version
 stow (GNU Stow) version 2.3.1
 ```
 
-The documentation invite me to [Reporting Bugs](https://www.gnu.org/software/stow/manual/html_node/Reporting-Bugs.html#Reporting-Bugs). by sending email to maintainers.
+The documentation invites me to [report bugs](https://www.gnu.org/software/stow/manual/html_node/Reporting-Bugs.html#Reporting-Bugs) by sending an email to the maintainers.
 
-Before doing this I wanted to check if it's not already reported and not mentioned on official doc in order to not bother maintainers and avoid spam notification
+Before doing this, I wanted to check that it was not already reported or mentioned in the official doc, so as not to bother the maintainers or send them spam.
 
 ### Report investigation
 
-Found some links:
- - [git repo](https://git.savannah.gnu.org/git/stow.git)
+I found some links:
 
+- [git repo](https://git.savannah.gnu.org/git/stow.git)
 - https://lists.gnu.org/mailman/listinfo/bug-stow
 - https://savannah.gnu.org/bugs/?group=stow
 - [mirror repo](https://github.com/aspiers/stow)
-- [main issue](https://github.com/aspiers/stow/issues/33) talking about exact same trouble
+- [main issue](https://github.com/aspiers/stow/issues/33) talking about the exact same trouble
 
 ### Check source code
 
-Just by curiosity i checked on sources
+Just out of curiosity, I checked the sources:
 
 ```
 $ mkdir ~/Devel/GNU && cd $_
@@ -247,19 +246,19 @@ ok(
 );
 ```
 
-It seems --dotfiles was added on `2.3.0` and test files are only testing without other parameters combined with `--dotfiles`
+It seems `--dotfiles` was added in `2.3.0`, and the test files only test it without other parameters.
 
 ## PR was done but closed
 
 https://github.com/aspiers/stow/pull/63
 
-## Next ?
+## Next?
 
-So much questions in my mind
+So many questions in my mind:
 
-- Why is there no bug identified on official doc ?
-- Why issues from mirror repo are not reported on official repo
-- Why this bug issued until 2019 and not yet fixed (maybe the is a good reason or lack of maintainer available)
-- Why people are so rude ([1](https://github.com/aspiers/stow/issues/33#issuecomment-1804889524), [2](https://github.com/aspiers/stow/issues/33#issuecomment-1902276202), and more...) in comments against [volunteers](https://github.com/aspiers/stow/issues/33#issuecomment-1431786737) and do not use this energy on positive matter
-- May I check how to fix and submit
-- Is there already a fix not yet packaged ?
+- Why is there no bug identified in the official doc?
+- Why are issues from the mirror repo not reported on the official repo?
+- Why has this bug been open since 2019 and not been fixed yet? (Maybe there is a good reason, or a lack of available maintainers.)
+- Why are people so rude ([1](https://github.com/aspiers/stow/issues/33#issuecomment-1804889524), [2](https://github.com/aspiers/stow/issues/33#issuecomment-1902276202), and more...) in comments against [volunteers](https://github.com/aspiers/stow/issues/33#issuecomment-1431786737) instead of using this energy on something positive?
+- Can I look at how to fix it, and submit the fix?
+- Is there already a fix that is not packaged yet?

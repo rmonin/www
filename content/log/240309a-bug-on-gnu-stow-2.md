@@ -1,24 +1,23 @@
 ---
-title: Bug on GNU Stow 2/3
+title: Bug in GNU Stow 2/3
 date: 2024-03-09
 lastmod: 2024-03-09
 description: "Identify and troubleshoot bugs in GNU Stow: Part 2"
 tags:
   - stow
-  - bug
-  - fix
+  - free-software
 draft: false
 ---
 
-# Bug on GNU Stow (continuation)
+# Bug in GNU Stow (continuation)
 
-This is a continuation of the log entry [Bug on GNU Stow 1/2](240308a-bug-on-gnu-stow.md)
+This is a continuation of the log entry [Bug in GNU Stow 1/3](240308a-bug-on-gnu-stow.md).
 
 ## Getting some more history info
 
-I compared [diff on github](https://github.com/aspiers/stow/compare/v2.2.2...v2.3.1) of lastest version (v2.3.1) and previous major version without `--dotfiles` param included (v2.2.2)
+I compared the [diff on GitHub](https://github.com/aspiers/stow/compare/v2.2.2...v2.3.1) of the latest version (v2.3.1) and the previous major version, without the `--dotfiles` param (v2.2.2).
 
-Then checked some [thread](https://lists.gnu.org/archive/html/stow-devel/2011-11/msg00003.html|) and files for my personal knowledge of history and vision of this project
+Then I checked a [thread](https://lists.gnu.org/archive/html/stow-devel/2011-11/msg00003.html) and some files, for my personal knowledge of the history and vision of this project:
 
 - [AUTHORS](https://raw.githubusercontent.com/aspiers/stow/master/AUTHORS),
 - [NEWS](https://raw.githubusercontent.com/aspiers/stow/master/NEWS),
@@ -28,7 +27,7 @@ Then checked some [thread](https://lists.gnu.org/archive/html/stow-devel/2011-11
 
 ## Retrieve code to play with
 
-I [previously](/log/240308a-bug-on-gnu-stow/#check-source-code) cloned original repo from [Savannah GNU's forge](https://savannah.gnu.org/projects/stow). So, in addition I forked github repo and aggregated everything on same local git project and checked [INSTALL.md](https://raw.githubusercontent.com/aspiers/stow/master/INSTALL.md)
+I [previously](/log/240308a-bug-on-gnu-stow/#check-source-code) cloned the original repo from [Savannah, GNU's forge](https://savannah.gnu.org/projects/stow). In addition, I forked the GitHub repo, aggregated everything in the same local git project and checked [INSTALL.md](https://raw.githubusercontent.com/aspiers/stow/master/INSTALL.md)
 
 ```
 $ cd ~/Devel/GNU/stow

@@ -4,8 +4,8 @@ date: 2024-03-16
 lastmod: 2024-03-16
 description: Discover the best bookmark managers to organize your web links.
 tags:
-  - productivity
-  - organization
+  - bookmarks
+  - digital
 draft: false
 ---
 
@@ -19,9 +19,9 @@ I used to rely on [Xmarks](https://en.wikipedia.org/wiki/Xmarks_Sync) in the pas
 
 In practice, this "non-method" does work for the majority of my needs. However, for the rare occasions when I need to find an obscure, poorly referenced site discussing a very specific topic, it falls short.
 
-Therefore, I've decided to give it another try, and I'm going to test out [Raindrop.io](https://raindrop.io) but i already know it will not be my final choice.
+Therefore, I've decided to give it another try, and I'm going to test out [Raindrop.io](https://raindrop.io) but I already know it will not be my final choice.
 
-[Wallabag](https://wallabag.org/) is truly remarkable, and I highly recommend it (even the [paid subscription](https://www.wallabag.it/en) pricing is consistently good 🥰). And won't supplant this app for my reading list and RSS management!
+[Wallabag](https://wallabag.org/) is truly remarkable, and I highly recommend it (even the [paid subscription](https://www.wallabag.it/en) pricing is consistently good 🥰). And Raindrop won't supplant it for my reading list and RSS management!
 
 ## Key features
 
@@ -29,20 +29,20 @@ Therefore, I've decided to give it another try, and I'm going to test out [Raind
 - **2FA login**
 - **Cross-Platform Syncing**
 - **Advanced Tagging**
-- **Rich Content Support** web pages, articles, images, videos, and documents.
-- **Bookmarklet**: plugin integrated to web browsers, allowing to save bookmarks with a single click.
+- **Rich Content Support**: web pages, articles, images, videos, and documents.
+- **Bookmarklet**: plugin integrated into web browsers, to save bookmarks with a single click.
 - **Collaboration Features**
-- **Backup** (only manually on free version) on html and csv formats (i.e simple and **open** format !)
+- **Backup** (only manually in the free version) in HTML and CSV formats (i.e. simple and **open** formats!)
 
 ## Drawbacks
 
-I did not find how to manage mail subscription except on Welcome email message... And it seems to spam easily for each minor action such as
+I did not find how to manage mail subscriptions, except in the welcome email... And it seems to spam easily for each minor action, such as:
 
 - Export file created
-- Bookmark imported
+- Bookmarks imported
 
-There are some missing features too
+There are some missing features too:
 
-- No builtin sync... https://better.raindrop.io/feature-requests/p/full-sync-with-chrome-and-safari
-- Bakcup is not automatic and process may takes some delay sometimes...
-- no auto tagging
+- No built-in sync... https://better.raindrop.io/feature-requests/p/full-sync-with-chrome-and-safari
+- Backup is not automatic, and the process may sometimes take a while...
+- No auto tagging

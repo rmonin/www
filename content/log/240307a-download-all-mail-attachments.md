@@ -4,10 +4,8 @@ date: 2024-03-07
 lastmod: 2024-03-07
 description: "How to download all the attachments of a mailbox with mutt."
 tags:
-  - mutt
-  - efficiency
   - email
-  - tips
+  - cli
 draft: false
 ---
 

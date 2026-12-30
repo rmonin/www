@@ -4,21 +4,19 @@ date: 2024-03-26
 lastmod: 2024-03-26
 description: "Why simplified settings panels are a problem for advanced needs."
 tags:
-  - streamlining
-  - settings
-  - productivity
-  - ux
+  - design
+  - linux
 toc: false
 draft: false
 ---
 
-# Streamlining UX of Settings Panel sucks !
+# Streamlining UX of Settings Panel sucks!
 
-I like the idea behind streamlining UX, to simplify the interface to cater to the mass usage. BUT for the rare advanced needs, don't make these options disappear... Just because they are rarely used doesn't mean they should vanish 😭
+I like the idea behind streamlining UX, to simplify the interface to cater to mass usage. BUT for the rare advanced needs, don't make these options disappear... Just because they are rarely used doesn't mean they should vanish 😭
 
-Here are some recent examples
+Here are some recent examples:
 
-## Gnome Files
+## GNOME Files
 
 ![nautilus sidebar](/files/gnome-nautilus/sidebar.png)
 
@@ -30,11 +28,11 @@ The essential shortcuts for me are:
 - Devel
 - Documents
 - Download
-- Eventually Some drives
+- Possibly some drives
 
-I don't care about having a Videos tab; I don't use it! And it's impossible to find out how to set this up in the preferences, nor in [Gnome Tweaks](https://wiki.gnome.org/action/show/Apps/Tweaks). There's a trick with `~/.config/user-dirs.dirs` and `~/.config/user-dirs.conf`, but that doesn't suit me either... I don't want to change the behavior of my XDG dirs; I just want to avoid displaying them in this sidebar because I rarely go there. And even if I wanted to use this solution, why is it so complicated? 😮 So, is it no longer possible to _right-click > remove the shortcut_? or to have a list of items to check in the settings?
+I don't care about having a Videos tab; I don't use it! And it's impossible to find out how to set this up in the preferences, nor in [GNOME Tweaks](https://wiki.gnome.org/action/show/Apps/Tweaks). There's a trick with `~/.config/user-dirs.dirs` and `~/.config/user-dirs.conf`, but that doesn't suit me either... I don't want to change the behavior of my XDG dirs; I just want to avoid displaying them in this sidebar because I rarely go there. And even if I wanted to use this solution, why is it so complicated? 😮 So, is it no longer possible to _right-click > remove the shortcut_, or to have a list of items to check in the settings?
 
-## Gnome screenshot
+## GNOME Screenshot
 
 With this tool, it seems that I can't change the default destination folder for images. I'm used to having everything automatically go to `~/Download`; it serves as my INBOX for everything, and if I need to clean up, I know I can safely delete this folder since if a file is useful, it will have been moved elsewhere beforehand. I don't want to have a `~/Images/Screenshots` directory specifically for this.
 

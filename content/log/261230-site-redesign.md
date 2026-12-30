@@ -5,7 +5,7 @@ lastmod: 2026-12-30
 description: A new version of this website, simpler and lighter.
 tags:
   - web
-  - hugo
+  - design
 ---
 
 I redesigned this website. The old version was fine, but I wanted something simpler, closer to a digital garden: a note can be short, unfinished, and still be here.
