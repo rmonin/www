@@ -1,21 +1,18 @@
 {{ define "main" }}
 {{ $versions := partial "versions.html" . }}
 {{ $note := $versions.note }}
-{{/* A draft exists only on the local site: a line shows it, also on a page without a section. */}}
-{{ if and .Draft (not .Section) }}<p><small><strong>draft</strong></small></p>{{ end }}
-{{ if or .Section (gt (len $versions.all) 1) }}
 {{ $day := .Date.Format "2006-01-02" }}
 {{ $edited := partial "edited.html" . }}
-{{/* This line and "Contents" are in English, also in a note in another language. */}}
+{{/* The line under the title, on each page (a draft exists only on the local site).
+     This line and "Contents" are in English, also in a note in another language. */}}
 <p{{ with .Params.lang }} lang="en"{{ end }}>
-{{- if .Section }}<small>{{ if .Draft }}<strong>draft</strong>, {{ end }}
+<small>{{ if .Draft }}<strong>draft</strong>, {{ end }}
 {{- with $note.Params.category }}{{ . }}, {{ end }}
 {{- with .Params.stage }}{{ . }}, {{ end -}}
 {{ if eq .Section "log" }}written {{ if gt $edited $day }}{{ $day }}, edited {{ end }}{{ else }}edited {{ end -}}
-<a href="{{ site.Params.github }}/www/commits/main/content/{{ .File.Path }}" title="History of this note on GitHub">{{ $edited }}</a></small>{{ end }}
+<a href="{{ site.Params.github }}/www/commits/main/content/{{ .File.Path }}" title="History of this note on GitHub">{{ $edited }}</a></small>
 {{/* The language is on the right, with a link to each translation. */}}
 <small>{{ range $i, $version := $versions.all }}{{ if $i }} / {{ end }}{{ if eq .page $ }}{{ .code }}{{ else }}<a href="{{ .page.RelPermalink }}" hreflang="{{ .code }}">{{ .code }}</a>{{ end }}{{ end }}</small></p>
-{{ end }}
 {{ if $note.Params.toc }}
 <details><summary{{ with .Params.lang }} lang="en"{{ end }}>Contents</summary>{{ .TableOfContents }}</details>
 {{ end }}
