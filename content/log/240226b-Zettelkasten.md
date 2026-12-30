@@ -11,5 +11,5 @@ tags:
 
 ## Zettelkasten
 
-Since everything needs a name these days, it seems that my CODEX is actually an implementation of the [zettelkasten](/codex/zettelkasten) method.
+Since everything needs a name these days, it seems that my CODEX is actually an implementation of the [zettelkasten](https://zettelkasten.de/introduction/) method.
 Nothing groundbreaking in our digital age, but it's interesting to know what it's called and perhaps delve into the topic a bit someday. 🤷
