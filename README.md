@@ -44,6 +44,16 @@ A note needs a title and one sentence. Optional front matter:
 | `tags` | list | links at the end of the note (only the tags of 2 pages or more), and choice of the "See also" notes, with `category` |
 | `draft` | `true` | not published, but readable in this public repository. The local site shows **draft** under the title |
 
+### Tags
+
+The rules are the same as in my private notes:
+
+- 1 to 3 tags per note.
+- A tag is a subject (`knots`). It is not the kind of page (`bookmarks` for a link, `til`, `tips`), except if this is the subject of the note.
+- In English, in lowercase, with dashes and no accent: `ski-touring`.
+- Plural for the things that you can count (`knots`), no change for an activity (`climbing`), a field (`security`) or a name (`linux`).
+- Reuse a tag before you create one. A real subject gets its tag from its first note.
+
 ### Translations
 
 To translate a note, add a file next to it, with the language in its name:
