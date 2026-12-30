@@ -1,7 +1,9 @@
 ---
 title: "Linge"
+description: "Homemade recipes to wash and whiten the laundry."
+stage: seedling
 date: 2024-10-31
-lastmod: 2024-11-1
+lastmod: 2024-11-01
 lang: "fr"
 category: Home & Maintenance
 

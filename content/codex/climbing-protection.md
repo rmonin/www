@@ -1,9 +1,10 @@
 ---
 title: "Protections"
+stage: seedling
 date: 2024-10-26
 lastmod: 2024-10-28
 lang: "fr"
-description:
+description: "Types of temporary climbing protection, with some unusual models."
 tags:
 category: Ascent
 toc: true

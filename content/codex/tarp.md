@@ -1,5 +1,7 @@
 ---
 title: Tarp
+description: "Links about tarps and how to set them up."
+stage: seedling
 date: 2024-10-30
 lastmod: 2024-10-31
 lang: "fr"

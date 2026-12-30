@@ -1,6 +1,6 @@
 ---
 title: Log
 keywords: [News, Updates, Log, TIL]
-description: Follow my daily musings and thoughts on various topics. Stay updated with my microblog for quick insights and reflections.
+description: "Short dated entries: what I learn, what I find, what annoys me."
 weight: 10
 ---

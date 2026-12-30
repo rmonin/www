@@ -7,7 +7,7 @@ tags:
   - books
 category: Outdoor
 toc: true
-draft: false
+draft: true
 ---
 # Bibliography
 Collection of some references, presented in the [Chicago style](/codex/chicago-style). Titles marked with ✓ indicate books I have read, while ✓✓ indicates books I own.

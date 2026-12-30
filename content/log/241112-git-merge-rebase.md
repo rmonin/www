@@ -2,7 +2,7 @@
 title: git merge VS git rebase
 date: 2024-11-12
 lastmod: 2024-11-12
-description: ""
+description: "A reminder on the difference between git merge and git rebase."
 tags:
   - bookmark
 toc: false

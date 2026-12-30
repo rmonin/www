@@ -1,5 +1,6 @@
 ---
 title: Bourne Shell
+stage: budding
 date: 2024-03-13
 lastmod: 2024-03-14
 description: Bourne Shell scripting, commands, and best practices.

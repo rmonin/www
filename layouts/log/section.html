@@ -1,0 +1,11 @@
+{{ define "main" }}
+{{ .Content }}
+{{ range .Pages.GroupByDate "2006" }}
+<h2>{{ .Key }}</h2>
+<ul class="log">
+{{- range .Pages.ByDate.Reverse }}
+<li><small>{{ .Date.Format "01-02" }}</small> {{ partial "link.html" . }}</li>
+{{- end }}
+</ul>
+{{ end }}
+{{ end }}

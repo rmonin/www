@@ -1,5 +1,6 @@
 ---
 title: "Inventory"
+stage: evergreen
 date: 2024-09-19
 lastmod: 2025-09-13
 description: My personal inventory of climbing gear, detailing each item to help me select the right equipment for different climbing situations.

@@ -1,5 +1,6 @@
 ---
 title: Keyboards
+stage: seedling
 date: 2024-02-25
 lastmod: 2024-02-28
 description: Explore different types of keyboards and their features.

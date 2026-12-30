@@ -1,0 +1,50 @@
+{{ define "main" }}
+{{ $versions := partial "versions.html" . }}
+{{ $note := $versions.note }}
+{{/* A draft exists only on the local site: a line shows it, also on a page without a section. */}}
+{{ if and .Draft (not .Section) }}<p><small><strong>draft</strong></small></p>{{ end }}
+{{ if or .Section (gt (len $versions.all) 1) }}
+{{/* The day of the last change: the last commit since the redesign, or the line `lastmod` of an older note.
+     The first commit of a Log entry (no parent) is its publication, not a change. */}}
+{{ $day := .Date.Format "2006-01-02" }}
+{{ $edited := .Lastmod.Format "2006-01-02" }}
+{{ with .GitInfo }}{{ $commit := .AuthorDate.Format "2006-01-02" }}{{ if and (gt $commit site.Params.redesign) (or .Parent (ne $.Section "log")) }}{{ $edited = $commit }}{{ end }}{{ end }}
+{{/* This line and "Contents" are in English, also in a note in another language. */}}
+<p{{ with .Params.lang }} lang="en"{{ end }}>
+{{- if .Section }}<small>{{ if .Draft }}<strong>draft</strong>, {{ end }}
+{{- with $note.Params.category }}{{ . }}, {{ end }}
+{{- with .Params.stage }}{{ . }}, {{ end -}}
+{{ if eq .Section "log" }}written {{ if gt $edited $day }}{{ $day }}, edited {{ end }}{{ else }}edited {{ end -}}
+<a href="{{ site.Params.github }}/www/commits/main/content/{{ .File.Path }}" title="History of this note on GitHub">{{ $edited }}</a></small>{{ end }}
+{{/* The language is on the right, with a link to each translation. */}}
+<small>{{ range $i, $version := $versions.all }}{{ if $i }} / {{ end }}{{ if eq .page $ }}{{ .code }}{{ else }}<a href="{{ .page.RelPermalink }}" hreflang="{{ .code }}">{{ .code }}</a>{{ end }}{{ end }}</small></p>
+{{ end }}
+{{ if $note.Params.toc }}
+<details><summary{{ with .Params.lang }} lang="en"{{ end }}>Contents</summary>{{ .TableOfContents }}</details>
+{{ end }}
+{{/* The title is already on the page: drop the first h1 of the note. */}}
+{{ $content := replaceRE `(?s)<h1.*?</h1>` "" .Content 1 }}
+{{/* A quote can end with a line "— Author, Book": show it small and gray.
+     Inline code that starts with a modifier key (`Ctrl+A`) becomes a key. */}}
+{{ replaceRE `<p>((?:—|&mdash;) .*?)</p>(\s*</blockquote>)` "<p><small>$1</small></p>$2" $content | replaceRE `<code>((?:Ctrl|Alt|Shift|Cmd|[⌃⌥⇧⌘])\+[^<]*)</code>` "<kbd>$1</kbd>" | safeHTML }}
+{{ end }}
+
+{{ define "end" }}
+{{/* End of a note: the entries before and after (Log), near notes (see `related` in hugo.yml), then the tags that lead to another note.
+     Each part appears only if it has a link. With no part, there is no line. A translation has the same end as its note. */}}
+{{ if .Section }}{{ with (partial "versions.html" .).note }}
+{{ $tags := where (.GetTerms "tags") "Pages.Len" "gt" 1 }}
+{{ $near := slice }}
+{{ if eq .Section "log" }}{{ with .PrevInSection }}{{ $near = $near | append . }}{{ end }}{{ with .NextInSection }}{{ $near = $near | append . }}{{ end }}{{ end }}
+{{ $related := site.RegularPages.Related . | complement $near | first 5 }}
+{{ if or $near $related $tags }}<hr>{{ end }}
+{{ if $near }}
+<p class="pager">
+{{ with .PrevInSection }}{{ with (partial "versions.html" .).first }}<a href="{{ .RelPermalink }}" rel="prev">←&nbsp;{{ .LinkTitle }}</a>{{ end }}{{ end }}
+{{ with .NextInSection }}{{ with (partial "versions.html" .).first }}<a href="{{ .RelPermalink }}" rel="next">{{ .LinkTitle }}&nbsp;→</a>{{ end }}{{ end }}
+</p>
+{{ end }}
+{{ with $related }}<h2>See also</h2>{{ partial "rows.html" . }}{{ end }}
+{{ with $tags }}<p><small>Tags: {{ range $i, $tag := . }}{{ if $i }}, {{ end }}<a href="{{ .RelPermalink }}">{{ .LinkTitle | lower }}</a>{{ end }}</small></p>{{ end }}
+{{ end }}{{ end }}
+{{ end }}

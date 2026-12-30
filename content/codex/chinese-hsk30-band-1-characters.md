@@ -1,8 +1,9 @@
 ---
 title: HSK 3.0 Band 1 - 字符
+stage: budding
 date: 2024-03-06
 lastmod: 2024-10-31
-lang: cn
+lang: zh
 description: Master Chinese characters from HSK 3.0 Band 1 with ease.
 tags:
   - chinese

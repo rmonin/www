@@ -1,5 +1,6 @@
 ---
 title: Android Fist Launch
+stage: budding
 date: 2024-11-19
 lastmod: 2024-11-20
 description: Procedure during first launch

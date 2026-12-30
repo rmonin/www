@@ -1,5 +1,7 @@
 ---
 title: "Courses alimentaires"
+description: "Reference prices for the food shopping list."
+stage: budding
 date: 2025-03-05
 lastmod: 2025-03-06
 lang: "fr"

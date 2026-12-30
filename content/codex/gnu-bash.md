@@ -1,5 +1,6 @@
 ---
 title: GNU Bash
+stage: budding
 date: 2024-03-13
 lastmod: 2024-03-14
 description: All my stuffs around the GNU Bash.

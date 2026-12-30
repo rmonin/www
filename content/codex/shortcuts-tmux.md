@@ -1,5 +1,7 @@
 ---
 title: Tmux Shortcuts
+description: "Keyboard shortcuts for tmux: panes, windows and sessions."
+stage: evergreen
 date: 2024-10-29
 lastmod: 2024-10-30
 tags:

@@ -1,5 +1,6 @@
 ---
 title: Facteur de chute
+stage: seedling
 date: 2024-09-16
 lastmod: 2024-09-17
 lang: fr

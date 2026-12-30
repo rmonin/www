@@ -1,5 +1,6 @@
 ---
 title: Configuration management database
+stage: seedling
 date: 2024-04-02
 lastmod: 2024-04-02
 description:

@@ -1,0 +1,6 @@
+{{/* Pages, one for each line. A title alone can be unclear ("Inventory"): add its section, then its theme or its date. */}}
+<ul class="rows">
+{{- range . }}
+<li>{{ partial "link.html" . }} {{ with (partial "versions.html" .).note }}<small>{{ .CurrentSection.LinkTitle }}, {{ .Params.category | default (.Date.Format "2006-01-02") }}</small>{{ end }}</li>
+{{- end }}
+</ul>

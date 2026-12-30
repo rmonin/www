@@ -1,5 +1,6 @@
 ---
 title: Zettelkasten
+stage: budding
 date: 2024-02-28
 lastmod: 2024-02-28
 description: Explore the power of Zettelkasten, a note-taking method that revolutionizes knowledge management. Learn how to boost productivity and enhance learning with this effective technique. Dive deeper into the world of Zettelkasten today and unlock your full potential!

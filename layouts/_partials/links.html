@@ -1,0 +1,5 @@
+<nav>
+{{- range (partial "first.html" .).ByTitle }}
+{{ partial "link.html" . }}
+{{- end }}
+</nav>

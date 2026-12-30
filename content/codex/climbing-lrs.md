@@ -1,8 +1,9 @@
 ---
 title: "Lead rope solo"
+stage: seedling
 date: 2024-10-15
 lastmod: 2024-10-16
-description:
+description: "Notes on lead rope solo: anchors, belay devices and backups."
 tags:
 category: Ascent
 toc: true

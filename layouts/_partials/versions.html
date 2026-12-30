@@ -1,0 +1,14 @@
+{{/* The versions of a note: `compass.md` and its translations (`compass.fr.md`), in the order of `languages` in hugo.yml.
+     "note" is the file without a language in its name, "first" is the version that the lists show. */}}
+{{ $path := strings.TrimSuffix (print "." .Params.lang) .Path }}
+{{ $note := site.GetPage $path }}
+{{ if not $note }}{{ errorf "content/%s is a translation: content%s.md must exist, and not be a draft." .File.Path $path }}{{ $note = . }}{{ end }}
+{{ $lang := $note.Params.lang | default "en" }}
+{{ $all := slice }}
+{{ range $code := site.Params.languages }}
+{{ $page := site.GetPage (print $path "." $code) }}
+{{ if eq $code $lang }}{{ $page = $note }}{{ end }}
+{{ with $page }}{{ $all = $all | append (dict "page" . "code" $code) }}{{ end }}
+{{ end }}
+{{ if not (in site.Params.languages $lang) }}{{ errorf "content/%s: add the language %q to `languages` and `cascade` in hugo.yml." $note.File.Path $lang }}{{ $all = slice (dict "page" $note "code" $lang) }}{{ end }}
+{{ return dict "note" $note "first" (index $all 0).page "all" $all }}
