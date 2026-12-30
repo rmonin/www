@@ -43,3 +43,4 @@ draft: false
 - https://www.brentbarghahn.com/climbing-blog/redpoint-rope-soloing-revised-2023
 - https://app.box.com/s/xe19rd4mymgu63vqaq1owf1doh2na92g
 - https://www.youtube.com/@YannCamusBlissClimbing
+- [Denis Corpet](https://www.corpet.net/Denis/Solo.html) (fr)
