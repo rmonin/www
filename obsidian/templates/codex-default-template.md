@@ -1,8 +1,9 @@
 ---
 title: {{title}}
+description: ""
 date: {{date}}
-lastmod: {{date}}
 stage: seedling
 category: Other
+draft: true
 ---
 
