@@ -57,7 +57,7 @@ A translation needs only `title`, `date` and `stage`. It takes `category`, `tags
 
 ### Dates
 
-The date under the title links to the history of the note on GitHub. It is the day of the last commit. A note older than the redesign keeps its line `lastmod` until its next commit. A Log entry shows the day of writing (`date`), then the day of its last change if there is one.
+Each page has a date under its title, except the home page and the lists. It links to the history of the page on GitHub. It is the day of the last commit. A note older than the redesign keeps its line `lastmod` until its next commit. A Log entry shows the day of writing (`date`), then the day of its last change if there is one.
 
 On paper, a page shows only the note. The menu becomes a path above the title: `~ RMM / Codex`.
 
