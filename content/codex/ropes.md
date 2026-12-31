@@ -1,6 +1,6 @@
 ---
 title: "Ropes"
-stage: budding
+stage: evergreen
 date: 2026-12-31
 description: A quick reference on climbing ropes, summarizing different types, their characteristics, and key points to remember for proper selection and use.
 tags:

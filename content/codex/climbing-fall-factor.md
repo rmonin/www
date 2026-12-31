@@ -1,6 +1,6 @@
 ---
 title: "Fall factor"
-stage: budding
+stage: evergreen
 date: 2026-12-31
 description: An informative sheet on fall factor in climbing, explaining its significance, calculations, and how it impacts safety during climbs.
 tags:

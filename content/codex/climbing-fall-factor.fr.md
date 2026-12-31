@@ -1,6 +1,6 @@
 ---
 title: "Facteur de chute"
-stage: budding
+stage: evergreen
 date: 2024-09-16
 ---
 # Facteur de chute
