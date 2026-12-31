@@ -58,14 +58,16 @@ The rules are the same as in my private notes:
 
 ### Translations
 
-To translate a note, add a file next to it, with the language in its name:
+The versions of a note are files next to each other. The English version has no language in its name, the others have one:
 
-- `compass.md`: the note, here in French (`lang: fr`).
-- `compass.en.md`: its English version.
+- `compass.md`: the English version, at `/codex/compass/`.
+- `compass.fr.md`: the French version, at `/codex/compass.fr/`.
+
+A note with no English version keeps its simple name, with its language in the front matter (`lang: fr`). When you translate it into English, rename it to `compass.fr.md`. The drawings with words follow the same rule: `parts.svg`, `parts.fr.svg`.
 
 The language of a note is at the right of the line under the title. With a translation, it becomes `en / fr`, with a link to the other version. The lists show a note in the first language that it has: English, French, Spanish, Russian, then Chinese. This order is in `hugo.yml`.
 
-A translation needs only `title`, `date` and `stage`. It takes `category`, `tags` and `toc` from the note. The RSS feed shows the note only.
+A file with a language in its name needs only `title`, `date` and `stage`. It takes `category`, `tags` and `toc` from the file with no language in its name. The RSS feed shows the note only.
 
 ### Dates
 

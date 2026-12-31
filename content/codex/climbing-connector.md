@@ -1,266 +1,263 @@
 ---
-title: "Connecteurs"
+title: "Connectors"
 stage: evergreen
-date: 2024-09-13
-lastmod: 2024-10-13
-lang: "fr"
+date: 2026-12-31
 description: A quick reference guide to understanding the key features of climbing carabiners, helping you choose the right connector for the right context, whether for rock climbing, mountaineering, or rope access.
 tags:
   - climbing
   - gear
 category: Ascent
 toc: true
-draft: false
 ---
-# Connecteurs
+# Connectors
 
-Un connecteur est une pièce métallique qui s'ouvre et se ferme, pour relier une corde, une sangle, un harnais ou un ancrage. Le terme regroupe les mousquetons et les maillons rapides.
+> **Note:** This page is an AI translation of the [French note](climbing-connector.fr.md).
 
-Le mot *mousqueton* désigne d'abord une arme : un mousquet court. Le cavalier l'accrochait à sa bandoulière avec une agrafe, le *porte-mousqueton*. Par abréviation, le nom de l'arme est passé au crochet ([CNRTL](https://www.cnrtl.fr/etymologie/mousqueton)).
+A connector is a piece of metal that opens and closes, to link a rope, a sling, a harness or an anchor. The term covers carabiners and quick links.
 
-## Anatomie
+The word *carabiner* is short for the German *Karabinerhaken*, "carbine hook." The hook first fastened a carbine, a short rifle, to a bandoleer ([Dictionary.com](https://www.dictionary.com/browse/carabiner)).
 
-![Anatomie d'un mousqueton : corps, fond, nez, bague de verrouillage, doigt, charnière et pontet](/files/climbing/carabiner-parts.svg)
+## Anatomy
 
-**Corps** La partie principale, souvent en aluminium ou en acier, qui supporte la charge. Voir [Profil du corps](#profil-du-corps).
+![Anatomy of a carabiner: body, spine, nose, locking sleeve, gate, hinge and captive bar](/files/climbing/carabiner-parts.svg)
 
-**Doigt** La partie mobile qui s'ouvre pour permettre l'insertion de la corde ou de l'équipement. Voir [Types de doigts](#types-de-doigts).
+**Body** The main part, often in aluminum or steel, which holds the load. See [Body profile](#body-profile).
 
-**Ressort** Situé dans le doigt, il maintient le mousqueton fermé en appliquant une pression pour que le doigt se referme automatiquement après ouverture.
+**Gate** The moving part, which opens to let the rope or the gear in. See [Gate types](#gate-types).
 
-**Nez** La partie du mousqueton qui se trouve à l'opposé de la charnière du doigt. C’est la zone où le doigt vient se poser lorsqu'il est fermé. Voir [Types de nez](#types-de-nez).
+**Spring** Inside the gate, it keeps the carabiner closed: it pushes the gate shut after each opening.
 
-**Charnière** L'articulation du doigt, qui permet son ouverture et fermeture. C’est un point de faiblesse potentiel, mais il est conçu pour supporter des charges élevées dans les modèles d'escalade.
+**Nose** The end of the body, on the side opposite the hinge. The gate rests against it when it is closed. See [Nose types](#nose-types).
 
-**Fond** La partie opposée au doigt, où la corde est censée rester positionnée pendant l'utilisation. Il est souvent plus épais pour éviter l'usure rapide de la corde.
+**Hinge** The joint of the gate, which lets it open and close. It is a potential weak point, but climbing models are designed to hold high loads.
 
-**Pontet** Sur certains mousquetons, notamment les modèles pour l’escalade artificielle ou l'assurage, il peut y avoir une petite barre fixe ou mobile qui empêche la corde de sortir accidentellement du mousqueton.
+**Spine** The side opposite the gate, where the rope is supposed to stay during use. It is often thicker, so that the rope does not wear it out quickly.
 
-### Profil du corps
+**Captive bar** Some carabiners, mainly for aid climbing or belaying, have a small fixed or moving bar. It keeps the rope from coming out of the carabiner by accident.
 
-Le profil change le poids, l'usure et le glissement de la corde. Le choix du profil peut avoir une incidence sur la friction, surtout avec une corde fine.
+### Body profile
 
-![Deux profils vus en coupe, avec la corde posée dessus : rond et en H](/files/climbing/carabiner-profiles.svg)
+The profile changes the weight, the wear and how the rope runs. It can affect friction, especially with a thin rope.
 
-Sur ce dessin, la corde passe sur le dessus : le H est couché.
+![Two profiles in cross-section, with the rope over the top: round stock and I-beam](/files/climbing/carabiner-profiles.svg)
 
-**Rond** La corde glisse bien et l'usure est régulière, mais le mousqueton est plus lourd.
+**Round stock** The rope runs smoothly and the wear is even, but the carabiner is heavier.
 
-**En H** Plus léger, il freine plus la corde et protège les marquages de l'abrasion. Il s'use plus vite sous la corde. Exemples : l'[OK](https://www.petzl.com/fr/fr/sport/produits/mousquetons-a-verrouillage/ok/OK_SPO_a2mw0000000BxXHAA0.html) et le [Sm'D](https://www.petzl.com/fr/fr/professionnel/produits/mousquetons-legers/smd/Sm-D-PRO_PRO_a2mw0000000Bu3mAAC.html) de Petzl.
+**I-beam** Lighter, it adds friction on the rope and protects the markings from abrasion. It wears faster under the rope. Petzl calls it an H cross-section: in this drawing, the H lies on its side. Examples: the Petzl [OK](https://www.petzl.com/us/en/sport/products/locking-carabiners/ok/OK_SPO_a2mw0000000BxXHAA0.html) and [Sm'D](https://www.petzl.com/us/en/professional/products/lightweight-carabiners/smd/Sm-D-PRO_PRO_a2mw0000000Bu3mAAC.html).
 
-**Mixte** Rond là où passe la corde, en H ailleurs. Exemple : l'[Attache](https://www.petzl.com/fr/fr/sport/produits/mousquetons-a-verrouillage/attache/ATTACHE_SPO_a2m68000000XZaUAAW.html) de Petzl, pensé pour l'assurage.
+**Mixed** Round where the rope runs, I-beam elsewhere. Example: the Petzl [Attache](https://www.petzl.com/us/en/sport/products/locking-carabiners/attache/ATTACHE_SPO_a2m68000000XZaUAAW.html), designed for belaying.
 
-> **Remarque :** Petzl a comparé les deux profils [en rappel sur la cordelette RAD LINE](https://www.petzl.com/fr/fr/sport/conseils-techniques/les-basiques/descente-en-rappel-sur-cordelette-rad-line/RADsystem-pe05-descente-rappel-JIVE_SPO_a77w0000000PC6hAAG.html) de 6 mm. Avec un demi-cabestan sur deux brins, la vitesse est bien contrôlée sur un corps en H. Sur un corps rond et un brin, le freinage est précaire.
+> **Note:** Petzl compared the two profiles [on rappel with the RAD LINE cord](https://www.petzl.com/us/en/sport/tech-tips/basic-techniques/rappelling-on-the-rad-line-cord/RADsystem-pe05-descente-rappel-JIVE_SPO_a77w0000000PC6hAAG.html), 6 mm thick. With a Munter hitch on two strands, an I-beam body gives good control of the speed. With a round body and one strand, there is too little friction to brake safely.
 
-### Types de doigts
+### Gate types
 
-![Cinq types de doigts vus de face : plein, à verrou, fil double, fil simple et double](/files/climbing/carabiner-gates.svg)
+![Five gate types seen from the front: solid, locking, wire, single wire and twin](/files/climbing/carabiner-gates.svg)
 
-**Plein** Une barre, droite ou courbe. Il est solide, mais plus lourd, et il peut geler. La forme courbe facilite le passage de la corde.
+**Solid** A bar, straight or bent. It is strong, but heavier, and it can freeze. The bent shape makes it easier to clip the rope.
 
-**À verrou** Un doigt plein avec une bague, qui évite une ouverture accidentelle. Il demande une manipulation de plus.
+**Locking** A solid gate with a sleeve, which prevents an accidental opening. It takes one more step to use.
 
-**Fil double** Une boucle de fil métallique. Il est plus léger, gèle moins et s'ouvre moins par à-coup lors d'une chute. Il a souvent un nez à crochet.
+**Wire** A loop of metal wire. It is lighter, freezes less and is less prone to gate lash in a fall. It often has a notched nose.
 
-**Fil simple** Un seul fil, comme l'[Ange de Petzl](https://www.petzl.com/fr/fr/sport/produits/mousquetons-simples/ange-s/ANGE-S_SPO_a2mw0000000HeNVAA0.html). Il est léger et a un nez keylock inversé, mais il existe peu de modèles.
+**Single wire** Only one wire, as on the [Petzl Ange](https://www.petzl.com/us/en/sport/products/non-locking-carabiners/ange-s/ANGE-S_SPO_a2mw0000000HeNVAA0.html). It is light and has a reverse keylock nose, but few models exist.
 
-**Double** Deux doigts opposés, par exemple un plein et un fil, à ouvrir l'un après l'autre, comme chez [Grivel](https://grivel.com/products/clepsydra-l-k10g). Il évite une ouverture accidentelle, sans bague à visser, mais demande un geste particulier.
+**Twin** Two opposed gates, for example one solid and one wire, which open one after the other, as on [Grivel](https://grivel.com/products/clepsydra-l-k10g) carabiners. It prevents an accidental opening with no sleeve to screw, but it takes a special hand movement.
 
-### Types de nez
+### Nose types
 
-![Quatre types de nez, doigt entrouvert : à crochet, keylock, keylock inversé et à capot](/files/climbing/carabiner-noses.svg)
+![Four nose types, with the gate a little open: notched, keylock, reverse keylock and hooded](/files/climbing/carabiner-noses.svg)
 
-**À crochet** Le doigt se loge dans une encoche du nez. Il est simple et moins cher, mais il s'accroche aux sangles, aux câbles et aux plaquettes.
+**Notched** The gate sits in a notch in the nose. It is simple and cheaper, but it snags on slings, cables and bolt hangers.
 
-**Keylock** Le nez s'emboîte dans le doigt, sans encoche. Il s'accroche très peu, mais coûte plus cher à fabriquer.
+**Keylock** The nose fits into the gate, with no notch. It snags very little, but costs more to make.
 
-**Keylock inversé** C'est le doigt qui s'emboîte dans le nez. Sur l'Ange de Petzl, le fil simple entre dans une fente du nez. Il n'y a pas de crochet non plus, donc il s'accroche très peu.
+**Reverse keylock** Here, the gate fits into the nose. On the Petzl Ange, the single wire goes into a slot in the nose. There is no hook here either, so it snags very little.
 
-**À capot** Un capot recouvre l'encoche, avec un doigt fil. Il reste léger et s'accroche peu, selon la forme du capot.
+**Hooded** A hood covers the notch, with a wire gate. It stays light and snags little, depending on the shape of the hood.
 
-La courbe du nez compte aussi : plus elle est douce, moins le mousqueton s'accroche.
+The curve of the nose matters too: the smoother it is, the less the carabiner snags.
 
-> **Attention :** Un mousqueton qui tient à la plaquette par le crochet du nez peut casser à [moins de 10 % de sa résistance](https://www.outdoorgearlab.com/topics/climbing/best-carabiner/buying-advice), soit moins de 2 kN.
+> **Warning:** A carabiner that hangs from a bolt hanger by the notch of its nose can break at [less than 10% of its strength](https://www.outdoorgearlab.com/topics/climbing/best-carabiner/buying-advice), which is less than 2 kN.
 
-### Système de verrouillage
+### Locking system
 
-Présent sur les mousquetons à verrouillage, ce mécanisme permet de sécuriser l'ouverture du doigt. Il peut être :
-- **À vis :** L’utilisateur visse manuellement une bague pour verrouiller le doigt.
-- **Automatique :** Un système de verrouillage qui se ferme automatiquement.
+On locking carabiners, this mechanism keeps the gate from opening. It can be:
+- **Screw-lock:** You screw a sleeve by hand to lock the gate.
+- **Auto-locking:** The gate locks by itself when it closes.
   - twist-lock
   - triple-lock
 
-## Formes
+## Shapes
 
-> **Attention :** La forme et le [type de la norme](#classification-norme-en-12275) sont deux choses différentes : un D asymétrique est souvent de type `B`. Dans les anciennes versions de la norme, le type `D` voulait dire « directionnel », pas « en forme de D ». Il s'appelle maintenant `T`.
+> **Warning:** The shape and the [type in the standard](#en-12275-types) are two different things: an offset D is often a type `B`. In older versions of the standard, type `D` meant "directional," not "D-shaped." It is now called `T`.
 
-![Quatre formes de mousquetons : ovale, poire, D asymétrique et D](/files/climbing/carabiner-shapes.svg)
+![Four carabiner shapes: oval, pear, offset D and D](/files/climbing/carabiner-shapes.svg)
 
-### Ovale
+### Oval
 
-**Types :** `X`, certains `B`
+**Types:** `X`, some `B`
 
-Le mousqueton le plus simple. Le fond et le doigt sont parallèles, il travaille dans l'axe.
+The simplest carabiner. The spine and the gate are parallel, and the load stays centered.
 
-Utile et conseillé pour les poulies, bloqueurs, jumars, etc., car cela fait travailler le mousqueton et le matériel dans l'axe.
+Useful and recommended for pulleys, ascenders, jumars, etc., because it keeps the carabiner and the gear in line.
 
-Pour un cabestan, il laisse peu de place. À éviter pour l'assurage : il peut se retourner et il est moins robuste que le D.
+It leaves little room for a clove hitch. Avoid it for belaying: it can flip, and it is not as strong as a D.
 
-### D et D asymétriques
+### D and offset D
 
-**Types :** `B`, certains `T`
+**Types:** `B`, some `T`
 
-À privilégier par défaut, connecteur simple (ex: vache, dégaine).
+The default choice, for a simple connection (such as a lanyard or a quickdraw).
 
-Le D simple a le fond parallèle au doigt contrairement au D asymétrique. On ne trouve quasiment que des D asymétriques.
+On a plain D, the spine is parallel to the gate. On an offset D, it is not. Almost all the models on sale are offset Ds.
 
-La corde va souvent se placer aux extrémités du fond (donc à l'opposé du doigt) : c'est là que le connecteur a le plus de résistance.
+The rope tends to settle at the ends of the spine, away from the gate: this is where the connector is strongest.
 
-En dépannage, il convient aussi pour les nœuds, l'assurage et les poulies.
+In a pinch, it also works for knots, belaying and pulleys.
 
-### Poire
+### Pear
 
-**Types :** `H`, `K` ou certains `B` et `T`
+**Types:** `H`, `K` or some `B` and `T`
 
-C'est le mousqueton officiel pour l'assurage et le rappel. Sa largeur laisse de la place au demi-cabestan.
+This is the official carabiner for belaying and rappelling. Its width leaves room for a Munter hitch.
 
-Ils peuvent être utilisés comme un mousqueton de type B, mais il n'est pas recommandé de le faire : en raison de leur forme, ils ont tendance à bouger, et la corde a tendance à travailler près du doigt, ou transversalement, ce qui fait perdre l'axe de force et diminue donc la résistance.
+You can use it like a type `B` carabiner, but it is not recommended. Because of its shape, it tends to move. The rope then tends to load it near the gate or crosswise. The load is no longer on the major axis, so the carabiner is weaker.
 
-À éviter avec les poulies et pour les connexions simples.
+Avoid it with pulleys and for simple connections.
 
-> **Remarque :** il existe des modèles directionnels (avec un pontet) pour éviter l'effet de retournement.
+> **Note:** some models are directional (with a captive bar), to keep the carabiner from flipping.
 
-## Exemples d'application
+## Uses
 
-| Application | Poire | D   | Ovale | Remarques |
-| ----------- | :---: | :-: | :---: | --------- |
-| Cabestan    | X     | (X) | X     | Peu de place sur un ovale |
-| Assurage    | X     | (X) |       | Peut être automatique, double lock minimum |
-| Rappel      | X     | X   |       | Un corps en H freine plus |
-| Vache       |       | X   |       |           |
-| Connexion   |       | X   | X     |           |
-| Progression |       | X   | X     | Peut avoir un doigt fil pour la légèreté |
-| Poulie      |       | (X) | X     | Pour travailler dans l'axe |
-| Via Ferrata | X     | X   |       | Type K, à verrouillage automatique |
-| Ancrage     | X     | X   | X     | D pour un ancrage simple, poire pour le point central du relais. Privilégier le plus résistant de ceux qu'on a sous la main. Ovale au point central si poulie. |
-{caption="(X) : en dépannage."}
+| Use | Pear | D   | Oval | Notes |
+| --- | :--: | :-: | :--: | ----- |
+| Clove hitch | X | (X) | X | Little room on an oval |
+| Belaying | X | (X) |   | Can be auto-locking, double-lock at least |
+| Rappelling | X | X |   | An I-beam body adds friction |
+| Lanyard |   | X   |      |       |
+| Connection |   | X | X |       |
+| Leading |   | X   | X    | Can have a wire gate, to save weight |
+| Pulley |    | (X) | X    | To keep the load in line |
+| Via ferrata | X | X |    | Type K, auto-locking |
+| Anchor | X  | X   | X    | D for a single anchor point, pear for the master point. Choose the strongest one you have on hand. Oval at the master point with a pulley. |
+{caption="(X): in a pinch."}
 
-> **Remarque :** sur une cordelette de 6 mm (RAD LINE), un Reverso avec un seul mousqueton freine trop peu. Petzl conseille d'en mettre deux, avec un système d'autoassurage : voir ses [essais de freinage](https://www.petzl.com/fr/fr/sport/conseils-techniques/les-basiques/descente-en-rappel-sur-cordelette-rad-line/RADsystem-pe05-descente-rappel-JIVE_SPO_a77w0000000PC6hAAG.html).
+> **Note:** on a 6 mm cord (RAD LINE), a Reverso with a single carabiner does not brake enough. Petzl recommends two carabiners, with a rappel backup: see its [braking tests](https://www.petzl.com/us/en/sport/tech-tips/basic-techniques/rappelling-on-the-rad-line-cord/RADsystem-pe05-descente-rappel-JIVE_SPO_a77w0000000PC6hAAG.html).
 
-## Maillons rapides
+## Quick links
 
-**Type :** `Q`
+**Type:** `Q`
 
-Ils se ferment avec un écrou à visser. Leur ouverture est plus lente que celle d'un mousqueton : ils servent aux connexions qu'on ouvre peu.
+They close with a nut that you screw. They are slower to open than a carabiner, so they suit the connections that you rarely open.
 
-> **Attention :** L'écrou doit être [vissé à fond, sans filet visible](https://support.decathlon.fr/notice-maillon-rapide). Un maillon doit être marqué **EN 12275** ou **EN 362** : un maillon de bricolage ne convient pas.
+> **Warning:** The nut must be [fully tightened, with no thread showing](https://cdn.shopify.com/s/files/1/0047/5093/4105/files/Maillon-Rapide-Owners-Manual_74ee75ac-da05-4362-9448-389f4f888646.pdf). A quick link must be marked **EN 12275** or **EN 362**: a hardware store link is not suitable.
 
-### Formes courantes
+### Common shapes
 
-![Trois maillons rapides : ovale, delta et demi-rond](/files/climbing/quicklink-shapes.svg)
+![Three quick links: oval, delta and half moon](/files/climbing/quicklink-shapes.svg)
 
-**Ovale** La forme standard, pour un ancrage ou une réchappe. La charge va dans la longueur.
+**Oval** The standard shape, for an anchor or to bail off a route. The load runs lengthwise.
 
-**Delta** Pour relier une sangle, qui se pose à plat sur la base. La charge va de la pointe vers la base.
+**Delta** To connect a sling, which lies flat on the base. The load runs from the tip to the base.
 
-**Demi-rond** Pour relier les deux points d'attache d'un harnais. La charge va dans la largeur, le long du côté plat.
+**Half moon** To connect the two tie-in points of a harness. The load runs across the width, along the flat side.
 
-> **Remarque :** il existe des deltas avec une barrette, comme le [Delta n°8 de Petzl](https://www.petzl.com/fr/fr/professionnel/produits/maillons-rapides/delta/DELTA-PRO_PRO_a2mw0000000Hes9AAC.html). Elle maintient un bloqueur ventral (Croll) en place sur le harnais.
+> **Note:** some deltas have a small bar, such as the [Petzl Delta, 8 mm version](https://www.petzl.com/us/en/professional/products/quick-links/delta/DELTA-PRO_PRO_a2mw0000000Hes9AAC.html). It holds a chest ascender (Croll) in place on the harness.
 
-### Formes plus rares
+### Less common shapes
 
-![Quatre maillons rapides : poire, carré, twist et trapèze](/files/climbing/quicklink-shapes-other.svg)
+![Four quick links: pear, square, twist and trapeze](/files/climbing/quicklink-shapes-other.svg)
 
-**Poire** Pour relier plusieurs éléments ensemble. La charge va dans la longueur.
+**Pear** To connect several items together. The load runs lengthwise.
 
-**Carré** Pour relier deux sangles plates de même largeur. La charge va d'une sangle à l'autre.
+**Square** To connect two flat slings of the same width. The load runs from one sling to the other.
 
-**Twist** Pour orienter librement les éléments reliés, grâce à sa torsion à 90°. La charge va dans la longueur.
+**Twist** To let the connected items face different ways, thanks to its 90° twist. The load runs lengthwise.
 
-**Trapèze** Pour relier deux sangles plates de largeurs différentes. La charge va d'une sangle à l'autre. Je n'en ai croisé qu'en parapente. Ne pas utiliser en escalade.
+**Trapeze** To connect two flat slings of different widths. The load runs from one sling to the other. I have only seen it in paragliding. Do not use it for climbing.
 
-Usages et sens de charge des maillons selon Péguet : [gamme EPI](https://peguet.com/ppe-certified-maillon-rapide-quick-links) et [trapèze](https://peguet.com/self-certified-maillon-rapide-quick-links/trapeze-maillon-rapide).
+Uses and loading directions of the quick links, from Péguet: [PPE range](https://peguet.com/ppe-certified-maillon-rapide-quick-links) and [trapeze](https://peguet.com/self-certified-maillon-rapide-quick-links/trapeze-maillon-rapide).
 
-## Normes
+## Standards
 
-Les mousquetons utilisés dans des contextes d'escalade, de spéléologie ou dans des travaux en hauteur doivent répondre à des normes strictes pour garantir la sécurité. Voici les principales normes qui s'appliquent.
+Carabiners for climbing, caving or work at height must meet strict safety standards. Here are the main ones.
 
-### Normes pour l'escalade et la spéléologie
-- **EN 12275** : Norme européenne qui définit les exigences pour les mousquetons utilisés en escalade et alpinisme. Elle spécifie notamment les tests de résistance pour les mousquetons dans différentes positions (axe majeur, mineur, avec le doigt ouvert, etc.).
-- **UIAA 121** : Norme de l'Union Internationale des Associations d'Alpinisme (UIAA). Cette norme complète la norme EN 12275 et impose un critère supplémentaire pour le type `K` (via ferrata) : 8 kN en appui sur une arête.
+### Standards for climbing and caving
+- **EN 12275**: European standard with the requirements for carabiners used in climbing and mountaineering. It defines the strength tests in several positions (major axis, minor axis, gate open, etc.).
+- **UIAA 121**: Standard of the International Climbing and Mountaineering Federation (UIAA). It adds to EN 12275 one more requirement for type `K` (via ferrata): 8 kN when loaded over an edge.
 
-Les mousquetons certifiés **EN 12275** ou **UIAA** doivent afficher leur résistance en kilonewtons (kN), selon les tests réalisés sur :
-- **L'axe majeur** (résistance la plus forte),
-- **L'axe mineur**,
-- **Doigt ouvert**.
+Carabiners certified to **EN 12275** or **UIAA** must show their strength in kilonewtons (kN), as tested on:
+- **The major axis** (the highest strength),
+- **The minor axis**,
+- **The major axis, gate open**.
 
-![carabiner strength ratings](/files/climbing/carabiner-strength-ratings.svg)
+![Strength ratings of a carabiner](/files/climbing/carabiner-strength-ratings.svg)
 
-### Classification norme EN 12275
+### EN 12275 types
 
-![Les types de connecteurs de la norme, avec l'ouverture minimale du doigt](/files/climbing/UIAA-121-connectors.jpg "Source : [UIAA, 2019](https://www.theuiaa.org/documents/safety-standards/Pictorial_UIAA121%20Connectors.pdf). Dessin de Georg Sojer.")
+![The connector types in the standard, with the minimum gate opening](/files/climbing/UIAA-121-connectors.jpg "Source: [UIAA, 2019](https://www.theuiaa.org/documents/safety-standards/Pictorial_UIAA121%20Connectors.pdf). Drawing by Georg Sojer.")
 
-| Type | Nom | Usage | Grand axe | Petit axe | Doigt ouvert |
+| Type | Name | Use | Major axis | Minor axis | Gate open |
 | :-: | --- | --- | --: | --: | --: |
-| `B` | Basic | Polyvalent | 20 | 7 | 7 |
-| `H` | HMS | Assurage | 20 | 7 | 6 |
+| `B` | Basic | All-purpose | 20 | 7 | 7 |
+| `H` | HMS | Belaying | 20 | 7 | 6 |
 | `K` | Klettersteig | Via ferrata | 25 | 7 | 8 |
-| `Q` | Quick link | Ancrages, réchappes | 25 | 10 | – |
-| `T` | Directionnel | Dégaines | 20 | – | 7 |
-| `X` | Ovale | Artif, poulies, bloqueurs | 18 | 7 | 5 |
-{caption="Valeurs minimales en kN, selon les normes EN 12275 de 2013 et UIAA 121 de 2018."}
+| `Q` | Quick link | Anchors, bailing | 25 | 10 | – |
+| `T` | Directional | Quickdraws | 20 | – | 7 |
+| `X` | Oval | Aid climbing, pulleys, ascenders | 18 | 7 | 5 |
+{caption="Minimum values in kN, from the standards EN 12275 (2013) and UIAA 121 (2018)."}
 
-- `H` vient de l'allemand *Halbmastwurfsicherung*, l'assurage au demi-cabestan.
-- `K` a un verrouillage automatique obligatoire.
-- `T` garde la charge dans une seule direction et limite le risque de charge latérale. Ne pas confondre avec la classe `T` de l'EN 362.
+- `H` comes from the German *Halbmastwurfsicherung*, belaying with a Munter hitch.
+- `K` must be auto-locking.
+- `T` keeps the load in one direction and limits the risk of cross-loading. Do not confuse it with class `T` of EN 362.
 
-### Normes pour les travaux en hauteur
+### Standards for work at height
 
-- **EN 362** : Norme européenne pour les connecteurs utilisés dans les équipements de protection individuelle (EPI) pour les travaux en hauteur. Elle régule les mousquetons pour les systèmes antichute, de retenue, de sauvetage et de maintien au travail.
+- **EN 362**: European standard for the connectors in personal protective equipment (PPE) for work at height. It covers carabiners for fall arrest, restraint, rescue and work positioning systems.
 
-  Selon cette norme, les mousquetons doivent passer des tests de résistance à des forces importantes et être équipés de systèmes de verrouillage automatiques ou manuels pour éviter les ouvertures accidentelles.
+  Under this standard, carabiners must pass high-load strength tests. They must also have an automatic or manual locking system, to prevent accidental openings.
 
-  Valeurs minimales pour un mousqueton de base (classe `B`) :
-  - **Grand axe, doigt verrouillé** : 20 kN
-  - **Grand axe, doigt fermé mais non verrouillé** : 15 kN
-  - **Petit axe** : 7 kN
+  Minimum values for a basic carabiner (class `B`):
+  - **Major axis, gate locked**: 20 kN
+  - **Major axis, gate closed but not locked**: 15 kN
+  - **Minor axis**: 7 kN
 
-- **EN 365** : Norme qui définit les exigences générales pour l'inspection, la maintenance, et la durée de vie des équipements de protection individuelle, y compris les mousquetons utilisés en travail en hauteur. **Elle ne fixe pas directement des valeurs minimales de résistance** pour les mousquetons ou les connecteurs.
+- **EN 365**: Standard with the general requirements for the inspection, maintenance and service life of personal protective equipment, including the carabiners used for work at height. **It does not directly set minimum strength values** for carabiners or connectors.
 
-### Classification norme EN 362
+### EN 362 classes
 
-La norme EN 362 a d'autres classes, surtout pour le matériel de travail en hauteur :
+EN 362 has other classes, mainly for work-at-height equipment:
 
-![Un connecteur de chaque classe : A, un grand crochet ; M, un anneau ; T, un crochet avec un œil](/files/climbing/carabiner-en362.svg)
+![One connector of each class: A, a large hook; M, a ring; T, a hook with an eye](/files/climbing/carabiner-en362.svg)
 
-| Classe | Nom | Verrouillé | Non verrouillé | Petit axe |
+| Class | Name | Locked | Not locked | Minor axis |
 | :-: | --- | --: | --: | --: |
-| `A` | Ancrage | 20 | 15 | – |
-| `M` | Multi-usage | 20 | 15 | 15 |
-| `T` | Terminaison | 20 | 15 | – |
-{caption="Valeurs minimales en kN, selon le [résumé de l'EN 362 par Edelrid](https://avs.edelrid.com/images/attribut/EN_362.pdf)."}
+| `A` | Anchor | 20 | 15 | – |
+| `M` | Multi-use | 20 | 15 | 15 |
+| `T` | Termination | 20 | 15 | – |
+{caption="Minimum values in kN, from the [summary of EN 362 by Edelrid](https://avs.edelrid.com/images/attribut/EN_362.pdf)."}
 
-### Ce qu'il faut retenir
+### Key points
 
-Les mousquetons doivent également avoir un marquage clair avec le numéro de la norme, la résistance en kN, et les informations du fabricant pour une utilisation en toute sécurité.
-- Il faut qu'ils aient une résistance minimale de **20 kN** sur le grand axe (18 kN pour un ovale)
-- Norme **UIAA 121**, **EN 12275** ou **EN 362**. Les autres sont à éviter.
+For safe use, a carabiner must also have clear markings: the number of the standard, the strength in kN and the details of the manufacturer.
+- It must have a minimum strength of **20 kN** on the major axis (18 kN for an oval).
+- Look for **UIAA 121**, **EN 12275** or **EN 362**. Avoid the others.
 
 ## Sources
 
-**Normes**
+**Standards**
 
 - [UIAA Recommendations Standard](https://theuiaa.org/documents/safety/Recommendations_Standard_121_BMC.pdf)
-- [UIAA 121, version de 2018](https://www.theuiaa.org/documents/safety-standards/121_UIAAConnectors_V4_2018.pdf)
+- [UIAA 121, 2018 version](https://www.theuiaa.org/documents/safety-standards/121_UIAAConnectors_V4_2018.pdf)
 
-**Choisir un mousqueton**
+**Choosing a carabiner**
 
-- [Les différentes formes de mousquetons | Petzl](https://www.petzl.com/FR/fr/Sport/Les-differentes-formes-de-mousquetons)
-- [QC Lab: Choosing the Right Carabiner | Black Diamond](https://eu.blackdiamondequipment.com/blogs/stories/qc-lab-choosing-the-right-carabiner)
+- [Different carabiner shapes | Petzl](https://www.petzl.com/us/en/sport/tech-tips/choosing-the-right-equipment/different-carabiner-shapes/mousquetonsV2-pe03-formes-mousquetons_SPO_a77w0000000GmvDAAS.html)
+- [QC Lab: Choosing the Right Carabiner | Black Diamond](https://blackdiamondequipment.com/blogs/stories/qc-lab-choosing-the-right-carabiner)
 - [How to Pick the Best Carabiner Shape for Rock Climbing | WeighMyRack](https://blog.weighmyrack.com/how-to-pick-the-best-carabiner-shape-for-rock-climbing/)
 - [How to Find the Best Most Snag-free Carabiner | WeighMyRack](https://blog.weighmyrack.com/keylock-carabiners-better-or-not/)
 - [How to Choose Carabiners | Trail & Crag (Archive)](https://web.archive.org/web/20250814182640/https://trailandcrag.com/rock-climbing/guide-carabiners)
 
-**Maillons rapides**
+**Quick links**
 
-- [Catalogue Maillon Rapide | Péguet](https://pdf.directindustry.com/viewerCatalog/maillon-rapide-peguet/peguet-maillon-rapide/7993-899254.html#open)
+- [Maillon Rapide catalog | Péguet](https://pdf.directindustry.com/viewerCatalog/maillon-rapide-peguet/peguet-maillon-rapide/7993-899254.html#open)

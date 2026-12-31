@@ -40,7 +40,7 @@ Text after the headings.
 
 ## Links
 
-- Internal: [Connecteurs](../climbing-connector.md)
+- Internal: [Connectors](../climbing-connector.md)
 - External: [Hugo](https://gohugo.io)
 - Bare address: https://gohugo.io/content-management/formats/
 - Long address: https://example.com/a/very/long/address/without/any/space/to/check/that/it/wraps/on/a/phone?query=typography

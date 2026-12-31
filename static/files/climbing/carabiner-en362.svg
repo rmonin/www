@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="660" height="185" viewBox="0 0 660 185">
-<title>Classes A, M et T de la norme EN 362</title>
+<title>Classes A, M and T of EN 362</title>
 <style>
 :root{--ink:#0f0f0f;--pin:#767676}
 @media(prefers-color-scheme:dark){:root{--ink:#f0f0f0;--pin:#898989}}
