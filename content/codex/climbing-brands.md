@@ -79,6 +79,7 @@ draft: false
 | [Osprey](https://www.osprey.com) | US | Helen of Troy | backpacks |
 | [Outdoor Research](https://www.outdoorresearch.com) | US | Youngone | clothing, gloves |
 | [Patagonia](https://www.patagonia.com) | US | independent | backpacks, clothing |
+| [Péguet](https://www.peguet.com) | France | Wichard | quick links |
 | [Petzl](https://www.petzl.com) | France | independent | ascenders, belay devices, carabiners, crampons, harnesses, headlamps, helmets, ice axes, ice screws, ropes, slings, via ferrata |
 | [Pieps](https://www.pieps.com) | Austria | private investor | avalanche beacons, probes, shovels |
 | Plum | France | independent | bindings |
