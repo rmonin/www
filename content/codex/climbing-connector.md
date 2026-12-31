@@ -31,7 +31,7 @@ The word *carabiner* is short for the German *Karabinerhaken*, "carbine hook." T
 
 **Hinge** The joint of the gate, which lets it open and close. It is a potential weak point, but climbing models are designed to hold high loads.
 
-**Spine** The side opposite the gate, where the rope is supposed to stay during use. It is often thicker, so that the rope does not wear it out quickly.
+**Spine** The side opposite the gate, and the strongest part. The load should stay close to it.
 
 **Captive bar** Some carabiners, mainly for aid climbing or belaying, have a small fixed or moving bar. It keeps the rope from coming out of the carabiner by accident.
 

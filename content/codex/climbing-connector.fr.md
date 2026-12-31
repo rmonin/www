@@ -23,7 +23,7 @@ Le mot *mousqueton* désigne d'abord une arme : un mousquet court. Le cavalier l
 
 **Charnière** L'articulation du doigt, qui permet son ouverture et fermeture. C’est un point de faiblesse potentiel, mais il est conçu pour supporter des charges élevées dans les modèles d'escalade.
 
-**Fond** La partie opposée au doigt, où la corde est censée rester positionnée pendant l'utilisation. Il est souvent plus épais pour éviter l'usure rapide de la corde.
+**Fond** La partie opposée au doigt, la plus solide. La charge doit passer au plus près d'elle.
 
 **Pontet** Sur certains mousquetons, notamment les modèles pour l’escalade artificielle ou l'assurage, il peut y avoir une petite barre fixe ou mobile qui empêche la corde de sortir accidentellement du mousqueton.
 
