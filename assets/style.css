@@ -63,6 +63,8 @@ body>hr~h2{font-size:1rem;margin:0 0 1rem}
 th,pre{background:var(--surface)}
 table{width:100%;margin:1rem 0;overflow-wrap:break-word;border-collapse:collapse;font-variant-numeric:tabular-nums}
 th,td{padding:.3rem .6rem;text-align:left;border-bottom:1px solid var(--line)}
+/* The number of a footnote stays next to the title of its column. */
+th:has(.footnote-ref){white-space:nowrap}
 @media screen{thead{position:sticky;top:0;z-index:1}}
 /* The row under the mouse: half of the color of the header, so that inline code stays visible. */
 @media(hover:hover){tbody tr:hover{background:color-mix(in srgb,var(--surface) 50%,#0000)}}
