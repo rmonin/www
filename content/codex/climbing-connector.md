@@ -14,7 +14,9 @@ draft: false
 ---
 # Connecteurs
 
-Terme générique, regroupe les mousquetons ainsi que les maillons rapides.
+Un connecteur est une pièce métallique qui s'ouvre et se ferme, pour relier une corde, une sangle, un harnais ou un ancrage. Le terme regroupe les mousquetons et les maillons rapides.
+
+Le mot *mousqueton* désigne d'abord une arme : un mousquet court. Le cavalier l'accrochait à sa bandoulière avec une agrafe, le *porte-mousqueton*. Par abréviation, le nom de l'arme est passé au crochet ([CNRTL](https://www.cnrtl.fr/etymologie/mousqueton)).
 
 ## Anatomie
 
@@ -90,7 +92,7 @@ Présent sur les mousquetons à verrouillage, ce mécanisme permet de sécuriser
 
 ## Formes
 
-> **Attention :** La forme et le [type de la norme](#classification-norme-en-12275) sont deux choses différentes : un D asymétrique est souvent de type `B`, et le type `D` veut dire « directionnel », pas « en forme de D ».
+> **Attention :** La forme et le [type de la norme](#classification-norme-en-12275) sont deux choses différentes : un D asymétrique est souvent de type `B`. Dans les anciennes versions de la norme, le type `D` voulait dire « directionnel », pas « en forme de D ». Il s'appelle maintenant `T`.
 
 ![Quatre formes de mousquetons : ovale, poire, D asymétrique et D](/files/climbing/carabiner-shapes.svg)
 
@@ -106,7 +108,7 @@ Pour un cabestan, il laisse peu de place. À éviter pour l'assurage : il peut s
 
 ### D et D asymétriques
 
-**Types :** `B`, certains `D`
+**Types :** `B`, certains `T`
 
 À privilégier par défaut, connecteur simple (ex: vache, dégaine).
 
@@ -118,7 +120,7 @@ En dépannage, il convient aussi pour les nœuds, l'assurage et les poulies.
 
 ### Poire
 
-**Types :** `H`, `K` ou certains `B` et `D`
+**Types :** `H`, `K` ou certains `B` et `T`
 
 C'est le mousqueton officiel pour l'assurage et le rappel. Sa largeur laisse de la place au demi-cabestan.
 
@@ -185,7 +187,7 @@ Les mousquetons utilisés dans des contextes d'escalade, de spéléologie ou dan
 
 ### Normes pour l'escalade et la spéléologie
 - **EN 12275** : Norme européenne qui définit les exigences pour les mousquetons utilisés en escalade et alpinisme. Elle spécifie notamment les tests de résistance pour les mousquetons dans différentes positions (axe majeur, mineur, avec le doigt ouvert, etc.).
-- **UIAA 121** : Norme de l'Union Internationale des Associations d'Alpinisme (UIAA). Cette norme complète la norme EN 12275 et impose des critères supplémentaires pour le type `K` (via ferrata) : 8 kN avec le doigt ouvert et 8 kN en appui sur une arête.
+- **UIAA 121** : Norme de l'Union Internationale des Associations d'Alpinisme (UIAA). Cette norme complète la norme EN 12275 et impose un critère supplémentaire pour le type `K` (via ferrata) : 8 kN en appui sur une arête.
 
 Les mousquetons certifiés **EN 12275** ou **UIAA** doivent afficher leur résistance en kilonewtons (kN), selon les tests réalisés sur :
 - **L'axe majeur** (résistance la plus forte),
@@ -196,21 +198,21 @@ Les mousquetons certifiés **EN 12275** ou **UIAA** doivent afficher leur résis
 
 ### Classification norme EN 12275
 
-![carabiners](/files/climbing/UIAA-121-carabiners.png)
+![Les types de connecteurs de la norme, avec l'ouverture minimale du doigt](/files/climbing/UIAA-121-connectors.jpg "Source : [UIAA, 2019](https://www.theuiaa.org/documents/safety-standards/Pictorial_UIAA121%20Connectors.pdf). Dessin de Georg Sojer.")
 
 | Type | Nom | Usage | Grand axe | Petit axe | Doigt ouvert |
 | :-: | --- | --- | --: | --: | --: |
 | `B` | Basic | Polyvalent | 20 | 7 | 7 |
-| `D` | Directionnel | Dégaines | 20 | – | 7 |
 | `H` | HMS | Assurage | 20 | 7 | 6 |
-| `K` | Klettersteig | Via ferrata | 25 | 7 | 8 (UIAA) |
+| `K` | Klettersteig | Via ferrata | 25 | 7 | 8 |
 | `Q` | Quick link | Ancrages, réchappes | 25 | 10 | – |
+| `T` | Directionnel | Dégaines | 20 | – | 7 |
 | `X` | Ovale | Artif, poulies, bloqueurs | 18 | 7 | 5 |
-{caption="Valeurs minimales en kN, selon la norme UIAA 121 de 2004."}
+{caption="Valeurs minimales en kN, selon les normes EN 12275 de 2013 et UIAA 121 de 2018."}
 
-- `D` garde la charge dans une seule direction et limite le risque de charge latérale.
 - `H` vient de l'allemand *Halbmastwurfsicherung*, l'assurage au demi-cabestan.
 - `K` a un verrouillage automatique obligatoire.
+- `T` garde la charge dans une seule direction et limite le risque de charge latérale. Ne pas confondre avec la classe `T` de l'EN 362.
 
 ### Normes pour les travaux en hauteur
 
@@ -249,7 +251,7 @@ Les mousquetons doivent également avoir un marquage clair avec le numéro de la
 **Normes**
 
 - [UIAA Recommendations Standard](https://theuiaa.org/documents/safety/Recommendations_Standard_121_BMC.pdf)
-- [UIAA - 121 2004](https://mproprovider.wordpress.com/wp-content/uploads/2008/07/uiaa121_connectors01-2004.pdf)
+- [UIAA 121, version de 2018](https://www.theuiaa.org/documents/safety-standards/121_UIAAConnectors_V4_2018.pdf)
 
 **Choisir un mousqueton**
 
