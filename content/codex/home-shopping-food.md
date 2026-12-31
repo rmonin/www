@@ -21,9 +21,11 @@ Il faut penser à regarder la dernière date d'édition pour savoir si les prix 
 
 Aussi, ce n'est pas une liste de courses. Ce que j'essaye de garder chez moi est dans [Garde-manger](/codex/home-pantry/).
 
+Les prix sont en euros, au kilo, au litre ou unitaires.
+
 ## Conserves
 
-| Nom | Prix unitaire / au litre  (€) |
+| Nom | Prix |
 | --------------      | ------------: |
 | Asperges blanches   |  9.70 |
 | Cœurs d'artichauts  | 16.50 |
@@ -54,7 +56,7 @@ Aussi, ce n'est pas une liste de courses. Ce que j'essaye de garder chez moi est
 
 ## Conserves Poisson
 
-| Nom    | Prix unitaire / au litre  (€) |
+| Nom    | Prix |
 | -----------------------------  | ----: |
 | Filet de thon à l'huile        | 42.00 |
 | Maquereaux Moutarde            |  9.20 |
@@ -66,7 +68,7 @@ Aussi, ce n'est pas une liste de courses. Ce que j'essaye de garder chez moi est
 
 ## Conserves tomates
 
-| Nom | Prix unitaire / au litre  (€) |
+| Nom | Prix |
 | ---------------- | ---------------: |
 | Concentré        |  5.70 |
 | Coulis de tomate |  2.10 |
@@ -78,7 +80,7 @@ Aussi, ce n'est pas une liste de courses. Ce que j'essaye de garder chez moi est
 
 ## Condiments
 
-| Nom | Prix unitaire / au litre  (€) |
+| Nom | Prix |
 | ------------------- | ------------: |
 | Bicarbonate         |  2.80 |
 | Bouillon de bœuf    | 11.05 |
@@ -86,6 +88,7 @@ Aussi, ce n'est pas une liste de courses. Ce que j'essaye de garder chez moi est
 | Bouillon de poule   | 10.25 |
 | Graisse de Canard   | 20.00 |
 | Gros sel            |  0.50 |
+| Jus de citron       |  2.95 |
 | Ketchup             |  3.40 |
 | Mayonnaise          |  7.80 |
 | Moutarde            |  5.15 |
@@ -98,9 +101,9 @@ Aussi, ce n'est pas une liste de courses. Ce que j'essaye de garder chez moi est
 | Sriracha |  |
 
 
-## Huile et vinaigre
+## Huiles
 
-| Nom | Prix unitaire / au litre  (€) |
+| Nom | Prix |
 | ---------------- | ---------------: |
 | Arachide         |  3.50 |
 | Colza            |  1.95 |
@@ -111,19 +114,22 @@ Aussi, ce n'est pas une liste de courses. Ce que j'essaye de garder chez moi est
 | Pépins de raisin |  5.45 |
 | Sésame           | 19.50 |
 | Tournesol        |  2.15 |
-| ---              |       |
+
+
+## Vinaigres
+
+| Nom | Prix |
+| ---------------- | ---------------: |
 | Balsamique       |  3.90 |
 | Cidre            |  3.50 |
 | Modène           |  3.98 |
 | Riz              |       |
 | Vin              |  1.45 |
-| ---              |       |
-| Jus de citron    |  2.95 |
 
 
 ## Laitages / Œufs
 
-| Nom | Prix unitaire / au litre  (€) |
+| Nom | Prix |
 | ----------------- | --------------: |
 | Lait demi-écrémé  |  1.30 |
 | Lait Entier       |  1.40 |
@@ -134,7 +140,7 @@ Aussi, ce n'est pas une liste de courses. Ce que j'essaye de garder chez moi est
 | Crème fraîche 30 %|  4.75 |
 | Faisselle 6 %     |  5.00 |
 | Fromage blanc 3 % |  2.60 |
-| Œuf               |  0.31 |
+| Œufs              |  0.31 |
 | Yaourt nature     |  1.50 |
 | Yaourt chèvre     |  3.60 |
 | Yaourt brebis     |  4.30 |
@@ -142,7 +148,7 @@ Aussi, ce n'est pas une liste de courses. Ce que j'essaye de garder chez moi est
 
 ## Pâtes
 
-| Nom | Prix unitaire / au litre  (€) |
+| Nom | Prix |
 | ----------------------- | ----: |
 | Coquillettes            |  1.95 |
 | Cannelloni              |  3.95 |
@@ -169,7 +175,7 @@ Aussi, ce n'est pas une liste de courses. Ce que j'essaye de garder chez moi est
 
 ## Plat préparé
 
-| Nom | Prix unitaire / au litre  (€) |
+| Nom | Prix |
 | ----------------- | --------------: |
 | Bouchées reine         |  6.22 |
 | Chili con carne        |  4.65 |
@@ -178,7 +184,7 @@ Aussi, ce n'est pas une liste de courses. Ce que j'essaye de garder chez moi est
 
 ## Poisson
 
-| Nom | Prix unitaire / au litre  (€) |
+| Nom | Prix |
 | ----------------- | --------------: |
 | Accras            | 15.00 |
 | Brandade          | 11.70 |
@@ -188,7 +194,7 @@ Aussi, ce n'est pas une liste de courses. Ce que j'essaye de garder chez moi est
 
 ## Riz
 
-| Nom | Prix unitaire / au litre  (€) |
+| Nom | Prix |
 | ------------- | -------------: |
 | Thaï (jasmin) |  2.25 |
 | Long          |  1.25 |
@@ -202,11 +208,12 @@ Aussi, ce n'est pas une liste de courses. Ce que j'essaye de garder chez moi est
 
 ## Sec
 
-| Nom | Prix unitaire / au litre  (€) |
+| Nom | Prix |
 | --------------   | ---------------: |
 | Amandes                            |       |
 | Cacahuètes grillées à sec MENGUY'S |  8.90 |
 | Chocolat noir         |  |
+| Farine de blé T45     |  |
 | Farine de blé T55     |  |
 | Farine de pois chiche |  |
 | Farine de sarrasin    |  |
@@ -230,7 +237,7 @@ Aussi, ce n'est pas une liste de courses. Ce que j'essaye de garder chez moi est
 
 ## Surgelé
 
-| Nom   | Prix unitaire / au litre  (€) |
+| Nom   | Prix |
 | ---------------------- | -----------: |
 | Brocolis               |  |
 | Calamar à la romaine   |  5.50 |
