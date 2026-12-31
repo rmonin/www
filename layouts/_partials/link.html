@@ -1,2 +1,2 @@
 {{/* The link to a note, in its first language. "(fr)" after the title: the note is not in English. */}}
-{{ with (partial "versions.html" .).first }}<a href="{{ .RelPermalink }}">{{ .LinkTitle }}{{ with .Params.lang }}{{ if ne . "en" }} <small>({{ . }})</small>{{ end }}{{ end }}</a>{{ end }}
+{{ with (partial "versions.html" .).first }}<a href="{{ .RelPermalink }}"{{ if .Draft }} class="draft"{{ end }}>{{ .LinkTitle }}{{ with .Params.lang }}{{ if ne . "en" }} <small>({{ . }})</small>{{ end }}{{ end }}</a>{{ end }}

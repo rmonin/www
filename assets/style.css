@@ -26,6 +26,8 @@ footer{margin-top:4rem}
 a{color:var(--heading);text-decoration:underline .1em var(--accent);text-underline-offset:.25em}
 /* A link in a gray text is gray too. Its line stays magenta. */
 :is(small,del,figcaption,caption) a{color:inherit}
+/* A draft in a list, on the local site only. */
+.draft{color:var(--muted);font-style:italic}
 a:hover,[aria-current]{color:var(--accent)}
 /* A small arrow after each external link, as high as the number of a footnote. It is the background of the link: it always stays with the last word. */
 @media screen{

@@ -44,7 +44,7 @@ Optional front matter:
 | `lang` | `fr`, `es`, `ru`, `zh` | no `lang` means English |
 | `toc` | `true` | closed list of the headings under the title |
 | `tags` | list | links at the end of the note (only the tags of 2 pages or more), and choice of the "See also" notes, with `category` |
-| `draft` | `true` | not published, but readable in this public repository. The local site shows **draft** under the title |
+| `draft` | `true` | not published, but readable in this public repository. The local site shows **draft** under the title, and the link in gray italics in the lists |
 
 ### Tags
 
