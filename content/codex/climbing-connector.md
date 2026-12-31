@@ -151,7 +151,7 @@ Ils peuvent être utilisés comme un mousqueton de type B, mais il n'est pas rec
 
 Ils se ferment avec un écrou à visser. Leur ouverture est plus lente que celle d'un mousqueton : ils servent aux connexions qu'on ouvre peu.
 
-> **Attention :** L'écrou doit être vissé à fond, sans filet visible. Un maillon doit être marqué **EN 12275** ou **EN 362** : un maillon de bricolage ne convient pas.
+> **Attention :** L'écrou doit être [vissé à fond, sans filet visible](https://support.decathlon.fr/notice-maillon-rapide). Un maillon doit être marqué **EN 12275** ou **EN 362** : un maillon de bricolage ne convient pas.
 
 ### Formes courantes
 
@@ -246,18 +246,19 @@ Les mousquetons doivent également avoir un marquage clair avec le numéro de la
 
 ## Sources
 
+**Normes**
+
 - [UIAA Recommendations Standard](https://theuiaa.org/documents/safety/Recommendations_Standard_121_BMC.pdf)
 - [UIAA - 121 2004](https://mproprovider.wordpress.com/wp-content/uploads/2008/07/uiaa121_connectors01-2004.pdf)
-- [How to Choose Carabiners | Trail & Crag (Archive)](https://web.archive.org/web/20250814182640/https://trailandcrag.com/rock-climbing/guide-carabiners)
-- [EN 362 Connectors, résumé de la norme | Edelrid](https://avs.edelrid.com/images/attribut/EN_362.pdf)
+
+**Choisir un mousqueton**
+
 - [Les différentes formes de mousquetons | Petzl](https://www.petzl.com/FR/fr/Sport/Les-differentes-formes-de-mousquetons)
-- [How to Pick the Best Carabiner Shape for Rock Climbing | WeighMyRack](https://blog.weighmyrack.com/how-to-pick-the-best-carabiner-shape-for-rock-climbing/)
-- [Delta Maillon Rapide | Péguet](https://peguet.com/ppe-certified-maillon-rapide-quick-links/delta-maillon-rapide)
-- [Catalogue Maillon Rapide | Péguet](https://pdf.directindustry.com/viewerCatalog/maillon-rapide-peguet/peguet-maillon-rapide/7993-899254.html#open)
-- [Notice du maillon rapide | Decathlon](https://support.decathlon.fr/notice-maillon-rapide)
 - [QC Lab: Choosing the Right Carabiner | Black Diamond](https://eu.blackdiamondequipment.com/blogs/stories/qc-lab-choosing-the-right-carabiner)
-- [Mousqueton Attache | Petzl](https://www.petzl.com/fr/fr/sport/produits/mousquetons-a-verrouillage/attache/ATTACHE_SPO_a2m68000000XZaUAAW.html)
+- [How to Pick the Best Carabiner Shape for Rock Climbing | WeighMyRack](https://blog.weighmyrack.com/how-to-pick-the-best-carabiner-shape-for-rock-climbing/)
 - [How to Find the Best Most Snag-free Carabiner | WeighMyRack](https://blog.weighmyrack.com/keylock-carabiners-better-or-not/)
-- [How to Choose the Right Climbing Carabiner | GearLab](https://www.outdoorgearlab.com/topics/climbing/best-carabiner/buying-advice)
-- [Carabiner Gear Guide | Climb On](https://climbonequipment.com/blogs/knowledge/carabiner-gear-guide)
-- [Descente en rappel sur cordelette RAD LINE | Petzl](https://www.petzl.com/fr/fr/sport/conseils-techniques/les-basiques/descente-en-rappel-sur-cordelette-rad-line/RADsystem-pe05-descente-rappel-JIVE_SPO_a77w0000000PC6hAAG.html)
+- [How to Choose Carabiners | Trail & Crag (Archive)](https://web.archive.org/web/20250814182640/https://trailandcrag.com/rock-climbing/guide-carabiners)
+
+**Maillons rapides**
+
+- [Catalogue Maillon Rapide | Péguet](https://pdf.directindustry.com/viewerCatalog/maillon-rapide-peguet/peguet-maillon-rapide/7993-899254.html#open)
