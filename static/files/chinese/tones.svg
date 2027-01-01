@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="230" viewBox="0 0 660 230">
+<title>The four tones on the five levels of the voice</title>
+<style>
+:root{--ink:#0f0f0f;--pin:#767676}
+@media(prefers-color-scheme:dark){:root{--ink:#f0f0f0;--pin:#898989}}
+path{fill:none;stroke-linecap:round;stroke-linejoin:round}
+.level{stroke:var(--pin);stroke-width:1.2}
+.tone{stroke:#d9202a;stroke-width:3.5}
+.dot{fill:#d9202a}
+text{fill:var(--ink);font:20px system-ui,sans-serif;text-anchor:middle}
+.big{font-size:26px}
+.num{text-anchor:end}
+</style>
+<path class="level" d="M30 22H656"/><text class="num" x="16" y="29">5</text>
+<path class="level" d="M30 54H656"/><text class="num" x="16" y="61">4</text>
+<path class="level" d="M30 86H656"/><text class="num" x="16" y="93">3</text>
+<path class="level" d="M30 118H656"/><text class="num" x="16" y="125">2</text>
+<path class="level" d="M30 150H656"/><text class="num" x="16" y="157">1</text>
+<path class="tone" d="M66 22L150 22"/><path class="tone" d="M139.3 14.7L150 22L139.3 29.3"/><circle class="dot" cx="66" cy="22" r="5"/>
+<text class="big" x="108" y="192">mā</text><text x="108" y="220">tone 1: 55</text>
+<path class="tone" d="M223 86L307 22"/><path class="tone" d="M294.0 22.7L307 22L302.9 34.3"/><circle class="dot" cx="223" cy="86" r="5"/>
+<text class="big" x="265" y="192">má</text><text x="265" y="220">tone 2: 35</text>
+<path class="tone" d="M380 118C388 142 396 150 410 150C436 150 450 94 464 54"/><path class="tone" d="M453.5 61.7L464 54L467.4 66.6"/><circle class="dot" cx="380" cy="118" r="5"/>
+<text class="big" x="422" y="192">mǎ</text><text x="422" y="220">tone 3: 214</text>
+<path class="tone" d="M537 22L621 150"/><path class="tone" d="M621.3 137.0L621 150L609.0 145.1"/><circle class="dot" cx="537" cy="22" r="5"/>
+<text class="big" x="579" y="192">mà</text><text x="579" y="220">tone 4: 51</text>
+</svg>
