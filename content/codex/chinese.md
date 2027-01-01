@@ -20,25 +20,27 @@ draft: false
 
 | Level            | Band    |                              HSK&nbsp;3.0 |                                            HSK&nbsp;2.0 |
 | ---------------- | ------- | ----------------------------------------: | ------------------------------------------------------: |
-| **Elementary**   | 1       | [500](chinese-hsk30-band-1-vocabulary.md) |  [150](https://mandarinbean.com/hsk-1-vocabulary-list/) |
-|                  | 2       |                                      1272 |  [300](https://mandarinbean.com/hsk-2-vocabulary-list/) |
-|                  | 3       |                                      2245 |  [600](https://mandarinbean.com/hsk-3-vocabulary-list/) |
-| **Intermediate** | 4       |                                      3245 | [1200](https://mandarinbean.com/hsk-4-vocabulary-list/) |
-|                  | 5       |                                      4316 | [2500](https://mandarinbean.com/hsk-5-vocabulary-list/) |
-|                  | 6       |                                      5456 | [5000](https://mandarinbean.com/hsk-6-vocabulary-list/) |
-| **Advanced**     | 7, 8, 9 |                                     11092 |                                                         |
+| **Elementary**   | 1       | [300](chinese-hsk30-band-1-vocabulary.md) |  [150](https://mandarinbean.com/hsk-1-vocabulary-list/) |
+|                  | 2       |                                       500 |  [300](https://mandarinbean.com/hsk-2-vocabulary-list/) |
+|                  | 3       |                                      1000 |  [600](https://mandarinbean.com/hsk-3-vocabulary-list/) |
+| **Intermediate** | 4       |                                      2000 | [1200](https://mandarinbean.com/hsk-4-vocabulary-list/) |
+|                  | 5       |                                      3600 | [2500](https://mandarinbean.com/hsk-5-vocabulary-list/) |
+|                  | 6       |                                      5400 | [5000](https://mandarinbean.com/hsk-6-vocabulary-list/) |
+| **Advanced**     | 7, 8, 9 |                                     11000 |                                                         |
 
 ### Quantitative Criteria for the new HSK 3.0
 
-| Stage            | Band    |  Syllable |                                 Character |                                Vocabulary |  Grammar |
-| ---------------- | ------- | --------: | ----------------------------------------: | ----------------------------------------: | -------: |
-| **Elementary**   | 1       |       269 | [300](chinese-hsk30-band-1-characters.md) | [500](chinese-hsk30-band-1-vocabulary.md) |       48 |
-|                  | 2       |  +199/468 |                                  +300/600 |                                 +772/1272 |  +81/129 |
-|                  | 3       |  +140/608 |                                  +300/900 |                                 +973/2245 |  +81/210 |
-| **Intermediate** | 4       |  +116/724 |                                 +300/1200 |                                +1000/3245 |  +76/286 |
-|                  | 5       |   +98/822 |                                +300/ 1500 |                                +1071/4316 |  +71/357 |
-|                  | 6       |   +86/908 |                                +300/ 1800 |                                +1140/5456 |  +67/424 |
-| **Advanced**     | 7, 8, 9 | +202/1110 |                                +1200/3000 |                               +5636/11092 | +148/572 |
+The numbers of characters and words come from the lists of the [official syllabus](https://hsk.cn-bj.ufileos.com/3.0/%E6%96%B0%E7%89%88HSK%E8%80%83%E8%AF%95%E5%A4%A7%E7%BA%B21219.pdf) (新版HSK考试大纲), published in November 2025. Each cell gives the new items of the band, then the total.
+
+| Stage            | Band    | Syllable[^2021] |                                 Character |                                Vocabulary | Grammar[^2021] |
+| ---------------- | ------- | --------------: | ----------------------------------------: | ----------------------------------------: | -------------: |
+| **Elementary**   | 1       |             269 | [246](chinese-hsk30-band-1-characters.md) | [300](chinese-hsk30-band-1-vocabulary.md) |             48 |
+|                  | 2       |        +199/468 |                                  +125/371 |                                  +200/500 |        +81/129 |
+|                  | 3       |        +140/608 |                                  +284/655 |                                 +500/1000 |        +81/210 |
+| **Intermediate** | 4       |        +116/724 |                                 +441/1096 |                                +1000/2000 |        +76/286 |
+|                  | 5       |         +98/822 |                                 +431/1527 |                                +1600/3600 |        +71/357 |
+|                  | 6       |         +86/908 |                                 +413/1940 |                                +1800/5400 |        +67/424 |
+| **Advanced**     | 7, 8, 9 |       +202/1110 |                                +1148/3088 |                               +5600/11000 |       +148/572 |
 
 #### Syllabe Criteria
 
@@ -50,7 +52,7 @@ In the HSK, students are assessed on their ability to recognize and produce the 
 
 _Characters_ refers to the written symbols used to represent words in the Chinese language. In the HSK, students are assessed on their ability to recognize, read, write, and use a certain number of characters, which are a fundamental component of the Chinese writing system.
 
-The number of characters that students need to know for handwriting in the HSK depends on the level of the test. Each level of the HSK covers a different set of characters, with more advanced levels requiring knowledge of a larger number of characters. For example, HSK Level 1 tests students on 300 characters, while HSK Level 6 tests students on around 1,800 characters.
+The number of characters that students need to know for handwriting in the HSK depends on the level of the test. Each level of the HSK covers a different set of characters, with more advanced levels requiring knowledge of a larger number of characters. For example, a student must recognize 246 characters for HSK Level 1, and 1,940 for HSK Level 6. The list for handwriting is shorter: 100 characters for Levels 1 and 2 together, 700 for Level 6, and 1,200 for Levels 7 to 9.
 
 #### Vocabulary Criteria
 
@@ -112,9 +114,12 @@ A cursive style of Chinese characters. Because it is not as abbreviated as cursi
 
 Running script had already been formed in the late Eastern Han Dynasty and reached its prime in the early Jin Dynasty. Its style moderates between regular script and cursive script: it is more free-flowing than the orderly regular script while more easily recognized than the spontaneous cursive script. It was thus widely used. Although running script runs in unrestrained manner, excelling in the writing of this script was not easy. Good practice of regular script is a pre-requisite for fine writing in running script. It comprises of the use of portly brushes and the dots and lines are bulging, comparable to iron wrapped in cotton; the use of ink is strong; the centre of the combination of the structure is closely knit while the upper right angle is relaxing.
 
+[^2021]: From the 2021 standard. The 2025 syllabus lists the grammar points but gives no total, and it has no list of syllables.
+
 ## Online Resources
 
-- Official Word List Source | [Website](http://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/s5987/202103/t20210329_523304.html) - [PDF](http://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/s5987/202103/W020210329527301787356.pdf)
+- Official HSK 3.0 syllabus, 2025 | [PDF](https://hsk.cn-bj.ufileos.com/3.0/%E6%96%B0%E7%89%88HSK%E8%80%83%E8%AF%95%E5%A4%A7%E7%BA%B21219.pdf)
+- Official Word List Source, 2021 standard | [Website](http://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/s5987/202103/t20210329_523304.html) - [PDF](http://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/s5987/202103/W020210329527301787356.pdf)
 - Official character list **[通用规范汉字表](http://www.moe.gov.cn/jyb_sjzl/ziliao/A19/201306/t20130601_186002.html)**
 - Pinyin Chart | [Website](https://yoyochinese.com/chinese-learning-tools/Mandarin-Chinese-pronunciation-lesson/pinyin-chart-table)
 - Flashcards | [Anki](https://apps.ankiweb.net/) - [Deck](https://ankiweb.net/shared/info/536858343)
